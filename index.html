@@ -202,6 +202,19 @@
     </div>
   </section>
 
+  <nav class="lineup" aria-label="Lineup">
+    <div class="wrap">
+    <ul>
+      <li><a href="#fui"><span class="ln">FUI Pack</span><span class="lp n">$29</span><span class="ls">Transparent HUD overlays</span></a></li>
+      <li><a href="#ui-kit"><span class="ln">UI Kit</span><span class="lp n">$39</span><span class="ls">HTML and CSS dashboard</span></a></li>
+      <li><a href="#field-notes"><span class="ln">Field Notes</span><span class="lp n">$29</span><span class="ls">A book on local agents</span></a></li>
+      <li><a href="#free"><span class="ln">Free to start</span><span class="lp f">Free</span><span class="ls">Sample, HUD and mods</span></a></li>
+      <li><a href="#commissions"><span class="ln">Commissions</span><span class="lp q">Quoted</span><span class="ls">Custom mods and HUDs</span></a></li>
+      <li><a href="#setup"><span class="ln">Setup service</span><span class="lp q">On request</span><span class="ls">Claude Code, on your machine</span></a></li>
+    </ul>
+    </div>
+  </nav>
+
   <section class="sec" id="packs" aria-labelledby="packs-title">
     <div class="wrap packs">
       <div class="ax" aria-hidden="true"><b>A</b></div>
@@ -315,11 +328,11 @@
   </section>
 
   <section class="sec" id="claude-code" aria-labelledby="cc-title">
-    <div class="wrap cc">
+    <div class="wrap cc cc4">
       <div class="ax" aria-hidden="true"><b>C</b></div>
       <div class="sh">
         <h2 class="h2" id="cc-title">For Claude Code users</h2>
-        <p>A free permission gate, a field guide to running local agents, and a desktop setup still in development.</p>
+        <p>Two free tools for permissions and rules, a field guide to running local agents, and a desktop setup still in development.</p>
       </div>
 
       <article class="entry" id="gate">
@@ -336,6 +349,22 @@
             <div class="s"><b>Silent</b><span>Everything else. Silence never approves anything.</span></div>
           </div>
           <div class="cta"><a class="btn pri ext" href="https://github.com/tomnexttech/vector-gate" rel="noopener">View on GitHub</a></div>
+        </div>
+      </article>
+
+      <article class="entry" id="rules-router">
+        <div>
+          <h3 class="h3">Rules Router</h3>
+          <p class="status">Open source, MIT</p>
+        </div>
+        <div class="body">
+          <p class="price">Free</p>
+          <p>A tool that puts rules into Claude Code by situation, so each turn gets the rules that fit it and not the whole book.</p>
+          <ul class="facts">
+            <li>Free under the MIT license</li>
+            <li>Source and install steps are on GitHub</li>
+          </ul>
+          <div class="cta"><a class="btn pri ext" href="https://github.com/tomnexttech/claude-code-rules-router" rel="noopener">View on GitHub</a></div>
         </div>
       </article>
 
@@ -386,7 +415,14 @@
           <p class="status">Installed on your own machine</p>
         </div>
         <div class="body">
-          <p>Claude Code forgets what you told it. I set up a memory and rules system on your machine, in your folders, with your own rules written down once. Your rules live in one file, split by situation, and the right ones go into the turn that needs them. Memory holds facts and history, apart from the rules. A request list stops the model from saying it is done while something you asked for is still open. A path gate keeps new work files out of the folders you name.</p>
+          <p>Claude Code forgets what you told it. I set up a memory and rules system on your machine, in your folders, with your own rules written down once.</p>
+          <dl class="parts">
+            <div><dt>Rules</dt><dd>Your rules live in one file, split by situation, and the right ones go into the turn that needs them.</dd></div>
+            <div><dt>Memory</dt><dd>Memory holds facts and history, apart from the rules.</dd></div>
+            <div><dt>Request list</dt><dd>A request list stops the model from saying it is done while something you asked for is still open.</dd></div>
+            <div><dt>Path gate</dt><dd>A path gate keeps new work files out of the folders you name.</dd></div>
+          </dl>
+          <p class="alt">If you only want the rules split by situation, the free <a class="lnk" href="#rules-router">Rules Router</a> is on GitHub.</p>
           <ul class="facts">
             <li>Plain Python, JSON and Markdown. No account, no server.</li>
             <li>Your settings are backed up first, and one command removes only what was added</li>
@@ -412,6 +448,7 @@
       </div>
       <article class="entry" id="com-small">
         <div>
+          <figure class="thumb reg"><img src="assets/commission-small.jpg" width="604" height="418" alt="A HUD theme: a fan gauge, a compass radar and a reticle in cyan, blue and green on a dark ground" loading="lazy" decoding="async"></figure>
           <h3 class="h3">Small</h3>
           <p class="status">About 3 to 7 days</p>
         </div>
@@ -422,6 +459,7 @@
       </article>
       <article class="entry" id="com-medium">
         <div>
+          <figure class="thumb reg"><img src="assets/commission-medium.jpg" width="604" height="418" alt="Night Jar Mk2, a two-legged walker with a gun on its side, in the BUTTERFINGERS model viewer" loading="lazy" decoding="async"></figure>
           <h3 class="h3">Medium</h3>
           <p class="status">About 1 to 2 weeks</p>
         </div>
@@ -432,6 +470,7 @@
       </article>
       <article class="entry" id="com-large">
         <div>
+          <figure class="thumb reg"><img src="assets/commission-large.jpg" width="604" height="418" alt="The BUTTERFINGERS armoured train, nine cars long, on a drafting grid" loading="lazy" decoding="async"></figure>
           <h3 class="h3">Large</h3>
           <p class="status">About 3 to 6 weeks</p>
         </div>
@@ -442,21 +481,21 @@
       </article>
     </div>
     <div class="wrap">
-      <div class="cols">
+      <div class="flow">
         <div>
           <h3 class="h3">How it goes</h3>
-          <ul class="rules">
+          <ol class="steps">
             <li>You write what you want, which Minecraft version and loader you run, and when you need it.</li>
             <li>I reply with a scope, a price and a date.</li>
             <li>You pay 50% up front. Work starts when the deposit arrives.</li>
             <li>I send a preview: screenshots for small work, video for medium and large.</li>
             <li>You send one round of changes per stage. A change of scope is a new quote.</li>
             <li>You pay the remaining 50%, and I send the final jar and the source for what I wrote.</li>
-          </ul>
+          </ol>
         </div>
         <div>
           <h3 class="h3">Good to know</h3>
-          <ul class="rules">
+          <ul class="rules know">
             <li>If you are not happy at the preview stage, I keep the deposit for the time spent and we stop there.</li>
             <li>I would like a line on your mod page or Discord saying who made it. If you need it unbranded, say so when you ask.</li>
             <li class="no">Not taken: anything that copies another creator's models or textures, uses a film studio's names or logos, or is made to break other people's servers</li>

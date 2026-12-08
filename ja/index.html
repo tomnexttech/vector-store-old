@@ -196,6 +196,20 @@
     </div>
   </section>
 
+  <nav class="lineup" aria-label="商品の一覧">
+    <div class="wrap">
+    <ul>
+      <li><a href="#fui"><span class="ln">FUI パック</span><span class="lp n">¥2,980</span><span class="ls">透過SF風HUD素材 12テーマ</span></a></li>
+      <li><a href="#ui-kit"><span class="ln">UI キット</span><span class="lp n">¥3,980</span><span class="ls">HTML と CSS のダッシュボード</span></a></li>
+      <li><a href="#room"><span class="ln">ROOM・STREAM</span><span class="lp n">¥700</span><span class="ls">ココフォリアと OBS 向け</span></a></li>
+      <li><a href="#free"><span class="ln">お試し</span><span class="lp f">無料</span><span class="ls">見本・HUD・MOD</span></a></li>
+      <li><a href="#field-notes"><span class="ln">Field Notes</span><span class="lp n">$29</span><span class="ls">ローカルエージェントの本</span></a></li>
+      <li><a href="#commissions"><span class="ln">受注制作</span><span class="lp q">見積り</span><span class="ls">MOD と HUD の制作</span></a></li>
+      <li><a href="#setup"><span class="ln">設定代行</span><span class="lp q">見積り</span><span class="ls">Claude Code をお使いの機へ</span></a></li>
+    </ul>
+    </div>
+  </nav>
+
   <section class="sec" id="packs" aria-labelledby="packs-title">
     <div class="wrap packs">
       <div class="ax" aria-hidden="true"><b>A</b></div>
@@ -344,11 +358,11 @@
   </section>
 
   <section class="sec" id="claude-code" aria-labelledby="cc-title">
-    <div class="wrap cc">
+    <div class="wrap cc cc4">
       <div class="ax" aria-hidden="true"><b>C</b></div>
       <div class="sh">
         <h2 class="h2" id="cc-title">Claude Code を使う方へ</h2>
-        <p>無料の権限ゲート、ローカルエージェントの運用記録、開発中のデスクトップ環境です。</p>
+        <p>権限と決まりのための無料の道具が二つ、ローカルエージェントの運用記録、開発中のデスクトップ環境です。</p>
       </div>
 
       <article class="entry" id="gate">
@@ -365,6 +379,22 @@
             <div class="s"><b>Silent</b><span>それ以外。ゲートが黙っていても、許可したことにはなりません。</span></div>
           </div>
           <div class="cta"><a class="btn pri ext" href="https://github.com/tomnexttech/vector-gate" rel="noopener">GitHub で見る</a></div>
+        </div>
+      </article>
+
+      <article class="entry" id="rules-router">
+        <div>
+          <h3 class="h3">Rules Router</h3>
+          <p class="status">オープンソース（MIT）</p>
+        </div>
+        <div class="body">
+          <p class="price">無料</p>
+          <p>場面ごとの決まりを Claude Code に差し込む道具です。毎回すべての決まりを読ませず、その場面に合う決まりだけを渡します。</p>
+          <ul class="facts">
+            <li>無料で、MIT ライセンスです</li>
+            <li>ソースと入れ方は GitHub にあります</li>
+          </ul>
+          <div class="cta"><a class="btn pri ext" href="https://github.com/tomnexttech/claude-code-rules-router" rel="noopener">GitHub で見る</a></div>
         </div>
       </article>
 
@@ -415,7 +445,14 @@
           <p class="status">お使いの機へ入れます</p>
         </div>
         <div class="body">
-          <p>Claude Code が、伝えた決まりを忘れてしまう。その直しを、あなたの機の、あなたのフォルダへ入れます。決まりは一つのファイルに場面ごとに分けて置き、要る場面の一回だけ差し込まれます。記憶は事実と経緯だけを、決まりと分けて置きます。依頼のリストは、頼んだ事が残っているのに「できました」と言われるのを止めます。パスのゲートは、指定した場所への新しい作業ファイルを止めます。</p>
+          <p>Claude Code が、伝えた決まりを忘れてしまう。その直しを、あなたの機の、あなたのフォルダへ入れます。</p>
+          <dl class="parts">
+            <div><dt>決まり</dt><dd>決まりは一つのファイルに場面ごとに分けて置き、要る場面の一回だけ差し込まれます。</dd></div>
+            <div><dt>記憶</dt><dd>記憶は事実と経緯だけを、決まりと分けて置きます。</dd></div>
+            <div><dt>依頼のリスト</dt><dd>依頼のリストは、頼んだ事が残っているのに「できました」と言われるのを止めます。</dd></div>
+            <div><dt>パスのゲート</dt><dd>パスのゲートは、指定した場所への新しい作業ファイルを止めます。</dd></div>
+          </dl>
+          <p class="alt">決まりを場面ごとに分ける部分だけなら、無料の <a class="lnk" href="#rules-router">Rules Router</a> を GitHub に置いています。</p>
           <ul class="facts">
             <li>Python・JSON・Markdown だけです。アカウントもサーバーも要りません。</li>
             <li>設定は先にバックアップを取り、外す命令は足した行だけを消します</li>
@@ -441,6 +478,7 @@
       </div>
       <article class="entry" id="com-small">
         <div>
+          <figure class="thumb reg"><img src="../assets/commission-small.jpg" width="604" height="418" alt="HUD のテーマの見本。暗い地に、扇形の計器・方位のレーダー・照準が水色や青や緑で並ぶ" loading="lazy" decoding="async"></figure>
           <h3 class="h3">小</h3>
           <p class="status">目安は3〜7日</p>
         </div>
@@ -451,6 +489,7 @@
       </article>
       <article class="entry" id="com-medium">
         <div>
+          <figure class="thumb reg"><img src="../assets/commission-medium.jpg" width="604" height="418" alt="BUTTERFINGERS のモデルビューアに立つ Night Jar Mk2。側面に砲を持つ二脚の機体" loading="lazy" decoding="async"></figure>
           <h3 class="h3">中</h3>
           <p class="status">目安は1〜2週間</p>
         </div>
@@ -461,6 +500,7 @@
       </article>
       <article class="entry" id="com-large">
         <div>
+          <figure class="thumb reg"><img src="../assets/commission-large.jpg" width="604" height="418" alt="製図の格子の上に伸びる、BUTTERFINGERS の九両編成の装甲列車" loading="lazy" decoding="async"></figure>
           <h3 class="h3">大</h3>
           <p class="status">目安は3〜6週間</p>
         </div>
@@ -471,21 +511,21 @@
       </article>
     </div>
     <div class="wrap">
-      <div class="cols">
+      <div class="flow">
         <div>
           <h3 class="h3">進め方</h3>
-          <ul class="rules">
+          <ol class="steps">
             <li>作りたい物、使っている Minecraft の版とローダー、必要な時期を書いて送ってください。</li>
             <li>範囲・金額・日程をお返事します。</li>
             <li>前金を50%いただきます。着手は入金の後です。</li>
             <li>プレビューをお渡しします。小は画像、中と大は動画です。</li>
             <li>修正は段階ごとに一回です。範囲が変わる時は、新しい見積もりになります。</li>
             <li>残りの50%をお支払いいただき、完成した jar と、私が書いた部分のソースをお渡しします。</li>
-          </ul>
+          </ol>
         </div>
         <div>
           <h3 class="h3">お知らせ</h3>
-          <ul class="rules">
+          <ul class="rules know">
             <li>プレビューの段階でお気に召さなければ、かかった時間分として前金をいただき、そこで終わりにします。</li>
             <li>MOD のページや Discord に、作り手として一行ご記載いただければ幸いです。名前を出したくない場合は、ご依頼の時にお伝えください。</li>
             <li class="no">お受けしない物: 他の作者のモデルやテクスチャの複製、映画会社の名前やロゴの使用、他人のサーバーを壊すための物</li>
