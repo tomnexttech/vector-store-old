@@ -23,3 +23,6 @@ Redistribution: (c) 2026 VECTOR MODS. Shown here only to advertise the
 products. Do not reuse or redistribute these images outside this page.
 Not an official Minecraft product. Not approved by or associated with Mojang
 or Microsoft.
+
+butterfingers-cradle-fa.gif: a frame sequence rendered from the author own
+BUTTERFINGERS mod model viewer (c) 2026 VECTOR MODS. Same terms as above.

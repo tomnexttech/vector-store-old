@@ -108,6 +108,36 @@
       "image": "https://tomnexttech.github.io/vector-store/assets/ja-stream.jpg",
       "brand": {"@type": "Brand", "name": "VECTOR MODS"},
       "offers": {"@type": "Offer", "url": "https://vectormods.booth.pm/items/9082166", "price": "0", "priceCurrency": "JPY", "availability": "https://schema.org/InStock", "seller": {"@id": "https://tomnexttech.github.io/vector-store/ja/#org"}}
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://tomnexttech.github.io/vector-store/ja/#butterfingers",
+      "name": "BUTTERFINGERS",
+      "description": "乗れる機体（CRADLE-FA・Night Jar Mk2・Spider Quad）・装甲列車・外骨格を足す Minecraft 用の無料 MOD。Fabric・NeoForge・Forge 向け。",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "Windows, macOS, Linux",
+      "image": "https://tomnexttech.github.io/vector-store/assets/butterfingers-cradle-fa.gif",
+      "downloadUrl": "https://www.curseforge.com/minecraft/mc-mods/butterfingers",
+      "offers": {"@type": "Offer", "url": "https://www.curseforge.com/minecraft/mc-mods/butterfingers", "price": "0.00", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "seller": {"@id": "https://tomnexttech.github.io/vector-store/ja/#org"}},
+      "author": {"@id": "https://tomnexttech.github.io/vector-store/ja/#org"}
+    },
+    {
+      "@type": "Service",
+      "@id": "https://tomnexttech.github.io/vector-store/ja/#commissions",
+      "name": "Minecraft の MOD と HUD の受注制作",
+      "serviceType": "MOD・HUD の受注制作",
+      "description": "三つの規模で受けます。HUD の一テーマか小さな機能、機体・乗り物・アイテム一式、サーバーや modpack のための MOD。内容を伺って見積もり、前金は 50%。",
+      "url": "https://tomnexttech.github.io/vector-store/ja/#commissions",
+      "provider": {"@id": "https://tomnexttech.github.io/vector-store/ja/#org"}
+    },
+    {
+      "@type": "Service",
+      "@id": "https://tomnexttech.github.io/vector-store/ja/#setup-service",
+      "name": "Claude Code 設定代行",
+      "serviceType": "Claude Code の記憶と決まりの仕組みの導入",
+      "description": "Claude Code の記憶と決まりの仕組みを、お使いの機へ入れます。場面ごとの決まり・分けた記憶・依頼のリスト・パスの門。内容を伺って見積もり。",
+      "url": "https://tomnexttech.github.io/vector-store/ja/#setup",
+      "provider": {"@id": "https://tomnexttech.github.io/vector-store/ja/#org"}
     }
   ]
 }
@@ -124,7 +154,9 @@
         <a href="#packs">商品</a>
         <a href="#free">無料</a>
         <a href="#claude-code">Claude Code</a>
+        <a href="#commissions">受注制作</a>
         <a href="#license">使用許諾</a>
+        <a href="https://www.patreon.com/VECTORMODS" rel="noopener">Patreon</a>
         <a href="../" lang="en" hreflang="en">English</a>
         <button class="tt" type="button" aria-label="ダークテーマ" aria-pressed="false">&#9680;</button>
       </nav>
@@ -143,7 +175,7 @@
           <a class="btn pri ext" href="https://vectormods.booth.pm/items/9040927" rel="noopener">BOOTH で買う ¥2,980</a>
           <a class="btn" href="#free">無料見本を見る</a>
         </div>
-        <p class="note">お支払いは BOOTH の画面で行います。</p>
+        <p class="note">お支払いは BOOTH の画面で行います。新作と更新は <a class="lnk ext" href="https://www.patreon.com/VECTORMODS" rel="noopener">Patreon</a> でもお知らせしています。</p>
       </div>
 
       <figure class="dwg">
@@ -288,6 +320,27 @@
         </tbody>
       </table>
     </div>
+    <div class="wrap">
+      <article class="prod" id="butterfingers">
+        <a class="media reg" href="https://www.curseforge.com/minecraft/mc-mods/butterfingers" rel="noopener" aria-label="CurseForge の BUTTERFINGERS">
+          <img src="../assets/butterfingers-cradle-fa.gif" width="604" height="419" alt="BUTTERFINGERS のモデルビューアで歩く CRADLE-FA。前腕ごとに機関砲を持つ、暗い色の装甲の機体" loading="lazy" decoding="async">
+        </a>
+        <div class="info">
+          <h3 class="h3">BUTTERFINGERS</h3>
+          <p class="price">無料<small>MOD</small></p>
+          <p>Minecraft に、乗れる機体と装甲列車と外骨格を足す MOD です。機体に乗り込んで撃ち、列車に乗れます。</p>
+          <ul class="facts">
+            <li>乗れる機体は CRADLE-FA・Night Jar Mk2・Spider Quad</li>
+            <li>双砲の先頭車・展開する斜路の貨車・最後尾車がある装甲列車</li>
+            <li>UDF 外骨格を着て、歩く・走る・跳ぶ・狙う</li>
+            <li>Fabric・NeoForge・Forge 向け</li>
+            <li>CurseForge で 11,437 ダウンロード（2026年12月8日）</li>
+          </ul>
+          <div class="cta"><a class="btn pri ext" href="https://www.curseforge.com/minecraft/mc-mods/butterfingers" rel="noopener">CurseForge で無料で入れる</a></div>
+          <p class="alt">対応する Minecraft の版は CurseForge のページで選べます。</p>
+        </div>
+      </article>
+    </div>
   </section>
 
   <section class="sec" id="claude-code" aria-labelledby="cc-title">
@@ -355,11 +408,100 @@
         </div>
       </article>
     </div>
+    <div class="wrap">
+      <article class="entry next" id="setup">
+        <div>
+          <h3 class="h3">設定代行</h3>
+          <p class="status">お使いの機へ入れます</p>
+        </div>
+        <div class="body">
+          <p>Claude Code が、伝えた決まりを忘れてしまう。その直しを、あなたの機の、あなたのフォルダへ入れます。決まりは一つのファイルに場面ごとに分けて置き、要る場面の一回だけ差し込まれます。記憶は事実と経緯だけを、決まりと分けて置きます。依頼のリストは、頼んだ事が残っているのに「できました」と言われるのを止めます。パスのゲートは、指定した場所への新しい作業ファイルを止めます。</p>
+          <ul class="facts">
+            <li>Python・JSON・Markdown だけです。アカウントもサーバーも要りません。</li>
+            <li>設定は先にバックアップを取り、外す命令は足した行だけを消します</li>
+            <li>一時間の遠隔の導入、または、それに加えてあなたの仕事に合わせた決まり20件と30日の直しを付けた形</li>
+            <li>API キーやパスワードは、求めません、読みません、預かりません</li>
+            <li>内容を伺って見積もり。独立した個人で、Anthropic とは無関係です。</li>
+          </ul>
+          <div class="cta">
+            <a class="btn pri ext" href="https://www.patreon.com/VECTORMODS" rel="noopener">Patreon でメッセージ</a>
+            <a class="btn ext" href="https://github.com/tomnexttech/vector-store/issues/new" rel="noopener">GitHub で issue を立てる</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="sec" id="commissions" aria-labelledby="com-title">
+    <div class="wrap cc">
+      <div class="ax" aria-hidden="true"><b>D</b></div>
+      <div class="sh">
+        <h2 class="h2" id="com-title">受注制作</h2>
+        <p>Minecraft の MOD と HUD を、三つの規模でお受けします。どれも内容を伺って見積もります。</p>
+      </div>
+      <article class="entry" id="com-small">
+        <div>
+          <h3 class="h3">小</h3>
+          <p class="status">目安は3〜7日</p>
+        </div>
+        <div class="body">
+          <p>VECTOR HUD の作風での新しい HUD のテーマ、既存の物の色替えや配置替え、または小さな機能一つです。新しい表示、キー割り当て、設定項目などを指します。</p>
+          <p>画面のどこに何を出したいかを伺い、先にスクリーンショットを、その後に jar をお渡しします。</p>
+        </div>
+      </article>
+      <article class="entry" id="com-medium">
+        <div>
+          <h3 class="h3">中</h3>
+          <p class="status">目安は1〜2週間</p>
+        </div>
+        <div class="body">
+          <p>機体一つ、乗り物一つ、またはアイテム一式を、モデル・テクスチャ・音・挙動まで作ります。BUTTERFINGERS の機体一台を思い浮かべてください。歩き、操縦席があり、撃ちます。</p>
+          <p>参考資料と決まり（強さ、作り方や入手の仕方）を送っていただき、中間でゲーム内の動画をお見せします。</p>
+        </div>
+      </article>
+      <article class="entry" id="com-large">
+        <div>
+          <h3 class="h3">大</h3>
+          <p class="status">目安は3〜6週間</p>
+        </div>
+        <div class="body">
+          <p>あなたのサーバーや modpack のための MOD です。世界観、バランス、設定、ほかに入れている MOD との連携まで合わせます。</p>
+          <p>まず、お互いが同意する一枚の仕様書から始めます。段階ごとにお渡しするので、最後のお支払いの前にサーバーで試せます。</p>
+        </div>
+      </article>
+    </div>
+    <div class="wrap">
+      <div class="cols">
+        <div>
+          <h3 class="h3">進め方</h3>
+          <ul class="rules">
+            <li>作りたい物、使っている Minecraft の版とローダー、必要な時期を書いて送ってください。</li>
+            <li>範囲・金額・日程をお返事します。</li>
+            <li>前金を50%いただきます。着手は入金の後です。</li>
+            <li>プレビューをお渡しします。小は画像、中と大は動画です。</li>
+            <li>修正は段階ごとに一回です。範囲が変わる時は、新しい見積もりになります。</li>
+            <li>残りの50%をお支払いいただき、完成した jar と、私が書いた部分のソースをお渡しします。</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="h3">お知らせ</h3>
+          <ul class="rules">
+            <li>プレビューの段階でお気に召さなければ、かかった時間分として前金をいただき、そこで終わりにします。</li>
+            <li>MOD のページや Discord に、作り手として一行ご記載いただければ幸いです。名前を出したくない場合は、ご依頼の時にお伝えください。</li>
+            <li class="no">お受けしない物: 他の作者のモデルやテクスチャの複製、映画会社の名前やロゴの使用、他人のサーバーを壊すための物</li>
+          </ul>
+        </div>
+      </div>
+      <div class="cta">
+        <a class="btn pri ext" href="https://www.patreon.com/VECTORMODS" rel="noopener">Patreon でメッセージ</a>
+        <a class="btn ext" href="https://github.com/tomnexttech/vector-store/issues/new" rel="noopener">GitHub で issue を立てる</a>
+      </div>
+    </div>
   </section>
 
   <section class="sec" id="license" aria-labelledby="license-title">
     <div class="wrap">
-      <div class="ax" aria-hidden="true"><b>D</b></div>
+      <div class="ax" aria-hidden="true"><b>E</b></div>
       <div class="sh">
         <h2 class="h2" id="license-title">使用許諾とよくある質問</h2>
         <p>動画・配信・ゲームなど、完成した作品の中でお使いいただけます。素材そのものの再配布・転売はできません。詳しくは各商品ページをご覧ください。</p>
@@ -392,7 +534,7 @@
     <div class="tb-grid">
       <div><span class="tb-k">Project</span><span class="tb-v">VECTOR MODS store</span></div>
       <div><span class="tb-k">Drawn</span><span class="tb-v">VECTOR</span></div>
-      <div><span class="tb-k">Date</span><span class="tb-v">2026-11</span></div>
+      <div><span class="tb-k">Date</span><span class="tb-v">2026-12</span></div>
       <div><span class="tb-k">Sheet</span><span class="tb-v"><a href="../" lang="en" hreflang="en">EN</a> / <a href="./" aria-current="page">JA</a></span></div>
     </div>
     <div class="tb-links">
@@ -402,7 +544,7 @@
       <a href="https://youtu.be/TIPVX3ZOXBI" rel="noopener">YouTube</a>
       <a href="https://www.patreon.com/VECTORMODS" rel="noopener">Patreon</a>
     </div>
-    <p>VECTOR MODS は、HUD の絵と道具を作る匿名のスタジオです。Minecraft 用の無料 MOD も2本、CurseForge で公開しています。</p>
+    <p>VECTOR MODS は、HUD の絵と道具を作る匿名のスタジオです。Minecraft 用の無料 MOD も3本、CurseForge で公開しています。</p>
     <p lang="en">Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</p>
     <p>© 2026 VECTOR MODS. All rights reserved except as licensed with each product.</p>
   </div>

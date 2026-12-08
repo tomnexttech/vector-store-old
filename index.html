@@ -105,6 +105,36 @@
       "offers": {"@type": "Offer", "url": "https://tomnexttech.gumroad.com/l/agent-fleet-field-notes-kit", "price": "45.00", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "seller": {"@id": "https://tomnexttech.github.io/vector-store/#org"}}
     },
     {
+      "@type": "SoftwareApplication",
+      "@id": "https://tomnexttech.github.io/vector-store/#butterfingers",
+      "name": "BUTTERFINGERS",
+      "description": "Free Minecraft mod with rideable mechs (CRADLE-FA, Night Jar Mk2, Spider Quad), an armoured train and an exoskeleton. For Fabric, NeoForge and Forge.",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "Windows, macOS, Linux",
+      "image": "https://tomnexttech.github.io/vector-store/assets/butterfingers-cradle-fa.gif",
+      "downloadUrl": "https://www.curseforge.com/minecraft/mc-mods/butterfingers",
+      "offers": {"@type": "Offer", "url": "https://www.curseforge.com/minecraft/mc-mods/butterfingers", "price": "0.00", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "seller": {"@id": "https://tomnexttech.github.io/vector-store/#org"}},
+      "author": {"@id": "https://tomnexttech.github.io/vector-store/#org"}
+    },
+    {
+      "@type": "Service",
+      "@id": "https://tomnexttech.github.io/vector-store/#commissions",
+      "name": "Custom Minecraft mods and HUDs",
+      "serviceType": "Minecraft mod and HUD commissions",
+      "description": "Commissions in three sizes: a HUD theme or small feature, one mech, vehicle or item set, or a mod built for your server or modpack. Quoted per project, 50% up front.",
+      "url": "https://tomnexttech.github.io/vector-store/#commissions",
+      "provider": {"@id": "https://tomnexttech.github.io/vector-store/#org"}
+    },
+    {
+      "@type": "Service",
+      "@id": "https://tomnexttech.github.io/vector-store/#setup-service",
+      "name": "Claude Code setup service",
+      "serviceType": "Installing a memory and rules system for Claude Code",
+      "description": "Memory and rules for Claude Code, installed on your own machine: rules split by situation, memory kept apart, a request list and a path gate. Priced on request.",
+      "url": "https://tomnexttech.github.io/vector-store/#setup",
+      "provider": {"@id": "https://tomnexttech.github.io/vector-store/#org"}
+    },
+    {
       "@type": "SoftwareSourceCode",
       "@id": "https://tomnexttech.github.io/vector-store/#gate",
       "name": "VECTOR GATE",
@@ -129,8 +159,10 @@
         <a href="#packs">Packs</a>
         <a href="#free">Free</a>
         <a href="#claude-code">Claude Code</a>
+        <a href="#commissions">Commissions</a>
         <a href="#license">License</a>
         <a href="#faq">FAQ</a>
+        <a href="https://www.patreon.com/VECTORMODS" rel="noopener">Patreon</a>
         <a href="ja/" lang="ja" hreflang="ja">日本語</a>
         <button class="tt" type="button" aria-label="Dark theme" aria-pressed="false">&#9680;</button>
       </nav>
@@ -149,7 +181,7 @@
           <a class="btn pri ext" href="https://tomnexttech.gumroad.com/l/vector-fui-pack" rel="noopener">Buy for $29 on Gumroad</a>
           <a class="btn ext" href="https://tomnexttech.gumroad.com/l/vector-fui-free-sample" rel="noopener">Get the free sample</a>
         </div>
-        <p class="note">Checkout opens on Gumroad. In Japan, <a class="lnk" href="ja/" hreflang="ja">buy in yen on BOOTH</a>.</p>
+        <p class="note">Checkout opens on Gumroad. In Japan, <a class="lnk" href="ja/" hreflang="ja">buy in yen on BOOTH</a>. New mods and updates are posted on <a class="lnk ext" href="https://www.patreon.com/VECTORMODS" rel="noopener">Patreon</a>.</p>
       </div>
 
       <figure class="dwg">
@@ -259,6 +291,27 @@
         </tbody>
       </table>
     </div>
+    <div class="wrap">
+      <article class="prod" id="butterfingers">
+        <a class="media reg" href="https://www.curseforge.com/minecraft/mc-mods/butterfingers" rel="noopener" aria-label="BUTTERFINGERS on CurseForge">
+          <img src="assets/butterfingers-cradle-fa.gif" width="604" height="419" alt="The CRADLE-FA walker, a dark armoured mech with an autocannon on each forearm, walking in the BUTTERFINGERS model viewer" loading="lazy" decoding="async">
+        </a>
+        <div class="info">
+          <h3 class="h3">BUTTERFINGERS</h3>
+          <p class="price">Free<small>MOD</small></p>
+          <p>Mechs, an armoured train and an exoskeleton for Minecraft. Board a walker, fire its guns, ride the train.</p>
+          <ul class="facts">
+            <li>Rideable mechs: CRADLE-FA, Night Jar Mk2 and Spider Quad</li>
+            <li>An armoured train with twin guns, drop-down ramps and tail cars</li>
+            <li>A UDF exoskeleton you wear to walk, run, jump and aim</li>
+            <li>Builds for Fabric, NeoForge and Forge</li>
+            <li>11,437 downloads on CurseForge (2026-12-08)</li>
+          </ul>
+          <div class="cta"><a class="btn pri ext" href="https://www.curseforge.com/minecraft/mc-mods/butterfingers" rel="noopener">Get it free on CurseForge</a></div>
+          <p class="alt">Pick your exact Minecraft version on the CurseForge page.</p>
+        </div>
+      </article>
+    </div>
   </section>
 
   <section class="sec" id="claude-code" aria-labelledby="cc-title">
@@ -326,11 +379,100 @@
         </div>
       </article>
     </div>
+    <div class="wrap">
+      <article class="entry next" id="setup">
+        <div>
+          <h3 class="h3">Setup service</h3>
+          <p class="status">Installed on your own machine</p>
+        </div>
+        <div class="body">
+          <p>Claude Code forgets what you told it. I set up a memory and rules system on your machine, in your folders, with your own rules written down once. Your rules live in one file, split by situation, and the right ones go into the turn that needs them. Memory holds facts and history, apart from the rules. A request list stops the model from saying it is done while something you asked for is still open. A path gate keeps new work files out of the folders you name.</p>
+          <ul class="facts">
+            <li>Plain Python, JSON and Markdown. No account, no server.</li>
+            <li>Your settings are backed up first, and one command removes only what was added</li>
+            <li>A one-hour guided setup, or the same plus 20 rules written for your own work and 30 days of fixes</li>
+            <li>I never ask for, read or hold your API keys or passwords</li>
+            <li>Priced on request. Independent, not affiliated with Anthropic.</li>
+          </ul>
+          <div class="cta">
+            <a class="btn pri ext" href="https://www.patreon.com/VECTORMODS" rel="noopener">Message on Patreon</a>
+            <a class="btn ext" href="https://github.com/tomnexttech/vector-store/issues/new" rel="noopener">Open a GitHub issue</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="sec" id="commissions" aria-labelledby="com-title">
+    <div class="wrap cc">
+      <div class="ax" aria-hidden="true"><b>D</b></div>
+      <div class="sh">
+        <h2 class="h2" id="com-title">Commissions</h2>
+        <p>Custom Minecraft mods and HUDs, in three sizes. Every job is quoted per project.</p>
+      </div>
+      <article class="entry" id="com-small">
+        <div>
+          <h3 class="h3">Small</h3>
+          <p class="status">About 3 to 7 days</p>
+        </div>
+        <div class="body">
+          <p>A new HUD theme in the VECTOR HUD style, a recolor or re-layout of an existing one, or one small feature: a new readout, a keybind, a config option.</p>
+          <p>You tell me what should be on screen and where. I send a screenshot first, then the jar.</p>
+        </div>
+      </article>
+      <article class="entry" id="com-medium">
+        <div>
+          <h3 class="h3">Medium</h3>
+          <p class="status">About 1 to 2 weeks</p>
+        </div>
+        <div class="body">
+          <p>One mech, one vehicle, or one set of items, with models, textures, sounds and behavior. Think of a single machine from BUTTERFINGERS: it walks, it has a cockpit, it fires.</p>
+          <p>You send references and the rules (how strong, how it is crafted or obtained). I send an in-game video at the halfway point.</p>
+        </div>
+      </article>
+      <article class="entry" id="com-large">
+        <div>
+          <h3 class="h3">Large</h3>
+          <p class="status">About 3 to 6 weeks</p>
+        </div>
+        <div class="body">
+          <p>A mod built for your server or modpack: your theme, your balance, your lore, and your integration with the other mods you run.</p>
+          <p>We start with a one-page spec that we both agree on. I deliver in stages, so you can test on your server before the final payment.</p>
+        </div>
+      </article>
+    </div>
+    <div class="wrap">
+      <div class="cols">
+        <div>
+          <h3 class="h3">How it goes</h3>
+          <ul class="rules">
+            <li>You write what you want, which Minecraft version and loader you run, and when you need it.</li>
+            <li>I reply with a scope, a price and a date.</li>
+            <li>You pay 50% up front. Work starts when the deposit arrives.</li>
+            <li>I send a preview: screenshots for small work, video for medium and large.</li>
+            <li>You send one round of changes per stage. A change of scope is a new quote.</li>
+            <li>You pay the remaining 50%, and I send the final jar and the source for what I wrote.</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="h3">Good to know</h3>
+          <ul class="rules">
+            <li>If you are not happy at the preview stage, I keep the deposit for the time spent and we stop there.</li>
+            <li>I would like a line on your mod page or Discord saying who made it. If you need it unbranded, say so when you ask.</li>
+            <li class="no">Not taken: anything that copies another creator's models or textures, uses a film studio's names or logos, or is made to break other people's servers</li>
+          </ul>
+        </div>
+      </div>
+      <div class="cta">
+        <a class="btn pri ext" href="https://www.patreon.com/VECTORMODS" rel="noopener">Message on Patreon</a>
+        <a class="btn ext" href="https://github.com/tomnexttech/vector-store/issues/new" rel="noopener">Open a GitHub issue</a>
+      </div>
+    </div>
   </section>
 
   <section class="sec" id="inside" aria-labelledby="inside-title">
     <div class="wrap">
-      <div class="ax" aria-hidden="true"><b>D</b></div>
+      <div class="ax" aria-hidden="true"><b>E</b></div>
       <div class="sh">
         <h2 class="h2" id="inside-title">What is inside</h2>
         <p>Sizes, formats and parts, so you know what lands in your project.</p>
@@ -374,7 +516,7 @@
 
   <section class="sec" id="license" aria-labelledby="license-title">
     <div class="wrap">
-      <div class="ax" aria-hidden="true"><b>E</b></div>
+      <div class="ax" aria-hidden="true"><b>F</b></div>
       <div class="sh">
         <h2 class="h2" id="license-title">License in short</h2>
         <p>What one purchase lets you do with the HUD packs and the UI Kit.</p>
@@ -405,7 +547,7 @@
 
   <section class="sec" id="faq" aria-labelledby="faq-title">
     <div class="wrap">
-      <div class="ax" aria-hidden="true"><b>F</b></div>
+      <div class="ax" aria-hidden="true"><b>G</b></div>
       <div class="sh">
         <h2 class="h2" id="faq-title">Questions</h2>
       </div>
@@ -441,7 +583,7 @@
     <div class="tb-grid">
       <div><span class="tb-k">Project</span><span class="tb-v">VECTOR MODS store</span></div>
       <div><span class="tb-k">Drawn</span><span class="tb-v">VECTOR</span></div>
-      <div><span class="tb-k">Date</span><span class="tb-v">2026-11</span></div>
+      <div><span class="tb-k">Date</span><span class="tb-v">2026-12</span></div>
       <div><span class="tb-k">Sheet</span><span class="tb-v"><a href="./" aria-current="page">EN</a> / <a href="ja/" lang="ja" hreflang="ja">JA</a></span></div>
     </div>
     <div class="tb-links">
@@ -451,7 +593,7 @@
       <a href="https://youtu.be/TIPVX3ZOXBI" rel="noopener">YouTube</a>
       <a href="https://www.patreon.com/VECTORMODS" rel="noopener">Patreon</a>
     </div>
-    <p>VECTOR MODS is an anonymous studio that makes HUD art and tools, including two free Minecraft mods on CurseForge.</p>
+    <p>VECTOR MODS is an anonymous studio that makes HUD art and tools, including three free Minecraft mods on CurseForge.</p>
     <p>Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</p>
     <p>© 2026 VECTOR MODS. All rights reserved except as licensed with each product.</p>
   </div>

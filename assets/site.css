@@ -343,3 +343,9 @@ p,li,dd{text-wrap:pretty}
 .tb p{margin:12px 0 0;max-width:46em}
 
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+
+/* a single entry set apart under the three-column row */
+.entry.next{border-top:1px solid var(--hair-2);padding-top:clamp(20px,3vw,30px)}
+.cta + .fine,.cta + .alt{margin-top:18px}
+.cc + .wrap{margin-top:clamp(22px,3vw,36px)}
+.cols + .cta{margin-top:26px}
