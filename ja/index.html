@@ -1,600 +1,64 @@
 <!doctype html>
-<html lang="ja">
+<html lang="ja" data-assets="../assets/v2/">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>透過のSF風HUD素材・UIキット・ココフォリアとOBSの素材 | VECTOR MODS</title>
-<meta name="description" content="動画・配信・ゲームに重ねる透過のSF風HUD素材（4K PNG とアルファ付き動画）、HTML と CSS だけのダッシュボード UI キット、ココフォリア用と OBS 用の素材。無料見本あり。">
+<title>ホログラムと HUD の道具・素材 | VECTOR MODS</title>
+<meta name="description" content="3D のホログラム、計器盤のような UI キット、ココフォリアと OBS の素材、Claude Code の道具、Minecraft の無料 MOD。VECTOR MODS の店です。">
 <link rel="canonical" href="https://tomnexttech.github.io/vector-store/ja/">
 <link rel="alternate" hreflang="en" href="https://tomnexttech.github.io/vector-store/">
 <link rel="alternate" hreflang="ja" href="https://tomnexttech.github.io/vector-store/ja/">
 <link rel="alternate" hreflang="x-default" href="https://tomnexttech.github.io/vector-store/">
-<meta name="robots" content="index,follow,max-image-preview:large">
-<meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#f2f4f4" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0c1116" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f0f3f4">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../favicon.ico" sizes="48x48">
-<link rel="icon" href="../assets/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="VECTOR MODS">
-<meta property="og:title" content="透過のSF風HUD素材・UIキット・ココフォリアとOBSの素材 | VECTOR MODS">
-<meta property="og:description" content="動画・配信・ゲームに重ねる透過のSF風HUD素材、HTML と CSS だけの UI キット、ココフォリア用と OBS 用の素材。無料見本あり。">
+<meta property="og:title" content="ホログラムと HUD の道具・素材 | VECTOR MODS">
+<meta property="og:description" content="3D のホログラム、計器盤のような UI キット、ココフォリアと OBS の素材、Claude Code の道具、Minecraft の無料 MOD。VECTOR MODS の店です。">
 <meta property="og:url" content="https://tomnexttech.github.io/vector-store/ja/">
-<meta property="og:image" content="https://tomnexttech.github.io/vector-store/assets/og.jpg">
+<meta property="og:image" content="https://tomnexttech.github.io/vector-store/assets/v2/og_ja.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="VECTOR FUI Pack の表紙。暗い地に水色と橙の透過のSF風HUD">
-<meta property="og:locale" content="ja_JP">
-<meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="透過のSF風HUD素材・UIキット・ココフォリアとOBSの素材 | VECTOR MODS">
-<meta name="twitter:description" content="動画・配信・ゲームに重ねる透過のSF風HUD素材、HTML と CSS だけの UI キット、ココフォリア用と OBS 用の素材。無料見本あり。">
-<meta name="twitter:image" content="https://tomnexttech.github.io/vector-store/assets/og.jpg">
-<meta name="twitter:image:alt" content="VECTOR FUI Pack の表紙。暗い地に水色と橙の透過のSF風HUD">
-<script>try{var t=localStorage.getItem('vx-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
-<link rel="stylesheet" href="../assets/site.css">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Organization",
-      "@id": "https://tomnexttech.github.io/vector-store/ja/#org",
-      "name": "VECTOR MODS",
-      "url": "https://tomnexttech.github.io/vector-store/ja/",
-      "logo": "https://tomnexttech.github.io/vector-store/assets/apple-touch-icon.png",
-      "sameAs": ["https://vectormods.booth.pm/", "https://www.patreon.com/VECTORMODS"]
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://tomnexttech.github.io/vector-store/ja/#site",
-      "url": "https://tomnexttech.github.io/vector-store/ja/",
-      "name": "VECTOR MODS",
-      "inLanguage": "ja",
-      "publisher": {"@id": "https://tomnexttech.github.io/vector-store/ja/#org"}
-    },
-    {
-      "@type": "Product",
-      "@id": "https://tomnexttech.github.io/vector-store/ja/#fui-pack",
-      "name": "透過SF風HUD素材パック 12テーマ（VECTOR FUI Pack）",
-      "description": "動画や配信に重ねて使う透過の HUD 素材です。1テーマにつき、全画面の 4K PNG、部品の PNG、アルファ付きの4秒動画2本が入っています。",
-      "image": "https://tomnexttech.github.io/vector-store/assets/fui-cover.jpg",
-      "brand": {"@type": "Brand", "name": "VECTOR MODS"},
-      "offers": {"@type": "Offer", "url": "https://vectormods.booth.pm/items/9040927", "price": "2980", "priceCurrency": "JPY", "availability": "https://schema.org/InStock", "seller": {"@id": "https://tomnexttech.github.io/vector-store/ja/#org"}}
-    },
-    {
-      "@type": "Product",
-      "@id": "https://tomnexttech.github.io/vector-store/ja/#ui-kit",
-      "name": "SF風HUDダッシュボード UI キット（VECTOR UI Kit）",
-      "description": "HTML と CSS だけで組める、計器盤のような画面の部品集です。フレームワーク不要。部品23種、テーマ2種。",
-      "image": "https://tomnexttech.github.io/vector-store/assets/ja-uikit.jpg",
-      "brand": {"@type": "Brand", "name": "VECTOR MODS"},
-      "offers": {"@type": "Offer", "url": "https://vectormods.booth.pm/items/9081901", "price": "3980", "priceCurrency": "JPY", "availability": "https://schema.org/InStock", "seller": {"@id": "https://tomnexttech.github.io/vector-store/ja/#org"}}
-    },
-    {
-      "@type": "Product",
-      "@id": "https://tomnexttech.github.io/vector-store/ja/#room",
-      "name": "VECTOR ROOM HUD",
-      "description": "ココフォリア用の SF HUD 素材セット。背景・前景・カットイン・パネル・マーカー、2テーマ。",
-      "image": "https://tomnexttech.github.io/vector-store/assets/room-hud.jpg",
-      "brand": {"@type": "Brand", "name": "VECTOR MODS"},
-      "offers": {"@type": "Offer", "url": "https://vectormods.booth.pm/items/9082139", "price": "700", "priceCurrency": "JPY", "availability": "https://schema.org/InStock", "seller": {"@id": "https://tomnexttech.github.io/vector-store/ja/#org"}}
-    },
-    {
-      "@type": "Product",
-      "@id": "https://tomnexttech.github.io/vector-store/ja/#stream",
-      "name": "VECTOR STREAM HUD",
-      "description": "OBS 用の配信オーバーレイ 1920x1080。カメラ枠・チャット枠・待機画面・テロップ帯・透過 WebM、2テーマ。",
-      "image": "https://tomnexttech.github.io/vector-store/assets/stream-hud.jpg",
-      "brand": {"@type": "Brand", "name": "VECTOR MODS"},
-      "offers": {"@type": "Offer", "url": "https://vectormods.booth.pm/items/9082154", "price": "700", "priceCurrency": "JPY", "availability": "https://schema.org/InStock", "seller": {"@id": "https://tomnexttech.github.io/vector-store/ja/#org"}}
-    },
-    {
-      "@type": "Product",
-      "@id": "https://tomnexttech.github.io/vector-store/ja/#room-sample",
-      "name": "VECTOR ROOM HUD 無料見本",
-      "description": "VECTOR ROOM HUD の見本です。買う前に、ココフォリアの部屋へ置いて確かめられます。",
-      "image": "https://tomnexttech.github.io/vector-store/assets/ja-room.jpg",
-      "brand": {"@type": "Brand", "name": "VECTOR MODS"},
-      "offers": {"@type": "Offer", "url": "https://vectormods.booth.pm/items/9082160", "price": "0", "priceCurrency": "JPY", "availability": "https://schema.org/InStock", "seller": {"@id": "https://tomnexttech.github.io/vector-store/ja/#org"}}
-    },
-    {
-      "@type": "Product",
-      "@id": "https://tomnexttech.github.io/vector-store/ja/#stream-sample",
-      "name": "VECTOR STREAM HUD 無料見本",
-      "description": "VECTOR STREAM HUD の見本です。買う前に、OBS の画面へ置いて確かめられます。",
-      "image": "https://tomnexttech.github.io/vector-store/assets/ja-stream.jpg",
-      "brand": {"@type": "Brand", "name": "VECTOR MODS"},
-      "offers": {"@type": "Offer", "url": "https://vectormods.booth.pm/items/9082166", "price": "0", "priceCurrency": "JPY", "availability": "https://schema.org/InStock", "seller": {"@id": "https://tomnexttech.github.io/vector-store/ja/#org"}}
-    },
-    {
-      "@type": "SoftwareApplication",
-      "@id": "https://tomnexttech.github.io/vector-store/ja/#butterfingers",
-      "name": "BUTTERFINGERS",
-      "description": "乗れる機体（CRADLE-FA・Night Jar Mk2・Spider Quad）・装甲列車・外骨格を足す Minecraft 用の無料 MOD。Fabric・NeoForge・Forge 向け。",
-      "applicationCategory": "GameApplication",
-      "operatingSystem": "Windows, macOS, Linux",
-      "image": "https://tomnexttech.github.io/vector-store/assets/butterfingers-cradle-fa.gif",
-      "downloadUrl": "https://www.curseforge.com/minecraft/mc-mods/butterfingers",
-      "offers": {"@type": "Offer", "url": "https://www.curseforge.com/minecraft/mc-mods/butterfingers", "price": "0.00", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "seller": {"@id": "https://tomnexttech.github.io/vector-store/ja/#org"}},
-      "author": {"@id": "https://tomnexttech.github.io/vector-store/ja/#org"}
-    },
-    {
-      "@type": "Service",
-      "@id": "https://tomnexttech.github.io/vector-store/ja/#commissions",
-      "name": "Minecraft の MOD と HUD の受注制作",
-      "serviceType": "MOD・HUD の受注制作",
-      "description": "三つの規模で受けます。HUD の一テーマか小さな機能、機体・乗り物・アイテム一式、サーバーや modpack のための MOD。内容を伺って見積もり、前金は 50%。",
-      "url": "https://tomnexttech.github.io/vector-store/ja/#commissions",
-      "provider": {"@id": "https://tomnexttech.github.io/vector-store/ja/#org"}
-    },
-    {
-      "@type": "Service",
-      "@id": "https://tomnexttech.github.io/vector-store/ja/#setup-service",
-      "name": "Claude Code 設定代行",
-      "serviceType": "Claude Code の記憶と決まりの仕組みの導入",
-      "description": "Claude Code の記憶と決まりの仕組みを、お使いの機へ入れます。場面ごとの決まり・分けた記憶・依頼のリスト・パスの門。内容を伺って見積もり。",
-      "url": "https://tomnexttech.github.io/vector-store/ja/#setup",
-      "provider": {"@id": "https://tomnexttech.github.io/vector-store/ja/#org"}
-    }
-  ]
-}
-</script>
+<link rel="stylesheet" href="../assets/v2/site.css?1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://tomnexttech.github.io/vector-store/ja/#org", "name": "VECTOR MODS", "url": "https://tomnexttech.github.io/vector-store/ja/", "logo": "https://tomnexttech.github.io/vector-store/assets/apple-touch-icon.png", "sameAs": ["https://vectormods.booth.pm/", "https://www.patreon.com/VECTORMODS"]}, {"@type": "WebSite", "@id": "https://tomnexttech.github.io/vector-store/ja/#site", "url": "https://tomnexttech.github.io/vector-store/ja/", "name": "VECTOR MODS", "inLanguage": "ja", "publisher": {"@id": "https://tomnexttech.github.io/vector-store/ja/#org"}}, {"@type": "Product", "@id": "https://tomnexttech.github.io/vector-store/ja/#agent", "name": "Studio Agent Pro", "description": "名前と性格を選んで入れる、自分専用のエージェント。人格 5 つとスキル 27 個。", "image": "https://tomnexttech.github.io/vector-store/assets/v2/agent.webp", "offers": {"@type": "Offer", "url": "https://vectormods.booth.pm/items/9502835", "price": "2980", "priceCurrency": "JPY", "availability": "https://schema.org/InStock", "seller": {"@id": "https://tomnexttech.github.io/vector-store/ja/#org"}}, "brand": {"@type": "Brand", "name": "VECTOR MODS"}}, {"@type": "Product", "@id": "https://tomnexttech.github.io/vector-store/ja/#hooks", "name": "決まりを毎回効かせるフック", "description": "一度伝えた決まりを、次の会話でも守らせます。", "image": "https://tomnexttech.github.io/vector-store/assets/v2/hooks.webp", "offers": {"@type": "Offer", "url": "https://vectormods.booth.pm/items/9347621", "price": "1980", "priceCurrency": "JPY", "availability": "https://schema.org/InStock", "seller": {"@id": "https://tomnexttech.github.io/vector-store/ja/#org"}}, "brand": {"@type": "Brand", "name": "VECTOR MODS"}}, {"@type": "Product", "@id": "https://tomnexttech.github.io/vector-store/ja/#ui-kit-2", "name": "SF風HUD UI キット 2", "description": "計器、図面、地形の板、警報。HTML と CSS だけです。", "image": "https://tomnexttech.github.io/vector-store/assets/v2/kit2.webp", "offers": {"@type": "Offer", "url": "https://vectormods.booth.pm/items/9093497", "price": "5980", "priceCurrency": "JPY", "availability": "https://schema.org/InStock", "seller": {"@id": "https://tomnexttech.github.io/vector-store/ja/#org"}}, "brand": {"@type": "Brand", "name": "VECTOR MODS"}}, {"@type": "Product", "@id": "https://tomnexttech.github.io/vector-store/ja/#ui-kit", "name": "SF風HUD UI キット", "description": "ダッシュボードの部品 23 種。フレームワークは要りません。", "image": "https://tomnexttech.github.io/vector-store/assets/v2/kit1.webp", "offers": {"@type": "Offer", "url": "https://vectormods.booth.pm/items/9081901", "price": "3980", "priceCurrency": "JPY", "availability": "https://schema.org/InStock", "seller": {"@id": "https://tomnexttech.github.io/vector-store/ja/#org"}}, "brand": {"@type": "Brand", "name": "VECTOR MODS"}}, {"@type": "Product", "@id": "https://tomnexttech.github.io/vector-store/ja/#room", "name": "VECTOR ROOM HUD", "description": "ココフォリアの部屋を SF の指令室に。動く素材 44 点と静止画 41 点。", "image": "https://tomnexttech.github.io/vector-store/assets/v2/room.webp", "offers": {"@type": "Offer", "url": "https://vectormods.booth.pm/items/9082139", "price": "700", "priceCurrency": "JPY", "availability": "https://schema.org/InStock", "seller": {"@id": "https://tomnexttech.github.io/vector-store/ja/#org"}}, "brand": {"@type": "Brand", "name": "VECTOR MODS"}}, {"@type": "Product", "@id": "https://tomnexttech.github.io/vector-store/ja/#stream", "name": "VECTOR STREAM HUD", "description": "OBS の配信画面。カメラ枠、チャット枠、待機画面、テロップ帯。", "image": "https://tomnexttech.github.io/vector-store/assets/v2/stream.webp", "offers": {"@type": "Offer", "url": "https://vectormods.booth.pm/items/9082154", "price": "700", "priceCurrency": "JPY", "availability": "https://schema.org/InStock", "seller": {"@id": "https://tomnexttech.github.io/vector-store/ja/#org"}}, "brand": {"@type": "Brand", "name": "VECTOR MODS"}}, {"@type": "Product", "@id": "https://tomnexttech.github.io/vector-store/ja/#fui", "name": "透過SF風HUD素材 12テーマ", "description": "4K の透過 PNG とアルファ付き動画。編集ソフトのトラックに置くだけです。", "image": "https://tomnexttech.github.io/vector-store/assets/v2/fui.webp", "offers": {"@type": "Offer", "url": "https://vectormods.booth.pm/items/9040927", "price": "2980", "priceCurrency": "JPY", "availability": "https://schema.org/InStock", "seller": {"@id": "https://tomnexttech.github.io/vector-store/ja/#org"}}, "brand": {"@type": "Brand", "name": "VECTOR MODS"}}, {"@type": "SoftwareApplication", "@id": "https://tomnexttech.github.io/vector-store/ja/#butterfingers", "name": "BUTTERFINGERS", "description": "乗って戦える二脚機、飛行機、装甲列車、外骨格。", "image": "https://tomnexttech.github.io/vector-store/assets/v2/bf.webp", "offers": {"@type": "Offer", "url": "https://www.curseforge.com/minecraft/mc-mods/butterfingers", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "seller": {"@id": "https://tomnexttech.github.io/vector-store/ja/#org"}}, "applicationCategory": "GameApplication", "operatingSystem": "Windows, macOS, Linux"}, {"@type": "SoftwareApplication", "@id": "https://tomnexttech.github.io/vector-store/ja/#hud", "name": "VECTOR HUD", "description": "映画のような計器を、ゲームの中でその場で描きます。", "image": "https://tomnexttech.github.io/vector-store/assets/v2/hud.webp", "offers": {"@type": "Offer", "url": "https://www.curseforge.com/minecraft/mc-mods/vector-hud", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "seller": {"@id": "https://tomnexttech.github.io/vector-store/ja/#org"}}, "applicationCategory": "GameApplication", "operatingSystem": "Windows, macOS, Linux"}, {"@type": "SoftwareApplication", "@id": "https://tomnexttech.github.io/vector-store/ja/#items", "name": "VECTOR HOLOGRAM ITEMS", "description": "街が立体で浮かぶ地図と、ホログラムの作業台やモニター。", "image": "https://tomnexttech.github.io/vector-store/assets/v2/items.webp", "offers": {"@type": "Offer", "url": "https://www.curseforge.com/minecraft/mc-mods/vector-items", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "seller": {"@id": "https://tomnexttech.github.io/vector-store/ja/#org"}}, "applicationCategory": "GameApplication", "operatingSystem": "Windows, macOS, Linux"}]}</script>
 </head>
 <body>
-<a class="skip" href="#main">本文へ</a>
-
-<header class="top">
-  <div class="wrap">
-    <div class="bar">
-      <a class="mark" href="./" aria-label="VECTOR MODS のトップ">VECTOR <span>MODS</span></a>
-      <nav class="nav" aria-label="節">
-        <a href="#packs">商品</a>
-        <a href="#free">無料</a>
-        <a href="#claude-code">Claude Code</a>
-        <a href="#commissions">受注制作</a>
-        <a href="#license">使用許諾</a>
-        <a href="https://www.patreon.com/VECTORMODS" rel="noopener">Patreon</a>
-        <a href="../" lang="en" hreflang="en">English</a>
-        <button class="tt" type="button" aria-label="ダークテーマ" aria-pressed="false">&#9680;</button>
-      </nav>
-    </div>
-  </div>
-</header>
-
-<main id="main">
-
-  <section class="hero" aria-labelledby="hero-title">
-    <div class="wrap hero-grid">
-      <div>
-        <h1 class="h1" id="hero-title">動画・配信・ゲームに重ねる、透過のSF風HUD素材。</h1>
-        <p class="lede">12テーマのSF風HUDを、透過 PNG とアルファ付き動画で収録しています。HTML と CSS だけで組めるダッシュボード UI キットと、ココフォリア・OBS 向けの素材もあります。</p>
-        <div class="cta">
-          <a class="btn pri ext" href="https://vectormods.booth.pm/items/9040927" rel="noopener">BOOTH で買う ¥2,980</a>
-          <a class="btn" href="#free">無料見本を見る</a>
-        </div>
-        <p class="note">お支払いは BOOTH の画面で行います。新作と更新は <a class="lnk ext" href="https://www.patreon.com/VECTORMODS" rel="noopener">Patreon</a> でもお知らせしています。</p>
-      </div>
-
-      <figure class="dwg">
-        <div class="dwg-row">
-          <div class="dim-x" aria-hidden="true"><i class="tk a"></i><i class="tk b"></i><span class="dim-v">3840</span></div>
-          <div class="frame reg">
-            <div class="shot">
-              <img src="../assets/fui-cover.jpg" width="1000" height="562" alt="VECTOR FUI Pack の表紙。暗い地に、扇形の計器とレーダーのある水色と橙の透過のSF風HUD" fetchpriority="high" decoding="async">
-              <i class="ld" style="--x:53%;--y:44%;--d:22px" aria-hidden="true"><span>PANEL</span></i>
-              <i class="ld" style="--x:76.5%;--y:63%;--d:48px" aria-hidden="true"><span>RETICLE</span></i>
-              <i class="ld" style="--x:88.5%;--y:16%;--d:22px" aria-hidden="true"><span>RADAR</span></i>
-            </div>
-          </div>
-          <div class="dim-y" aria-hidden="true"><i class="tk a"></i><i class="tk b"></i><span class="dim-v">2160</span></div>
-        </div>
-        <figcaption>FUI Pack の表紙を、実際に届く寸法で描いています。各テーマは 3840x2160 の透過 PNG で、パネル・照準・レーダーは単体の部品としても収録しています。</figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <nav class="lineup" aria-label="商品の一覧">
-    <div class="wrap">
-    <ul>
-      <li><a href="#fui"><span class="ln">FUI パック</span><span class="lp n">¥2,980</span><span class="ls">透過SF風HUD素材 12テーマ</span></a></li>
-      <li><a href="#ui-kit"><span class="ln">UI キット</span><span class="lp n">¥3,980</span><span class="ls">HTML と CSS のダッシュボード</span></a></li>
-      <li><a href="#room"><span class="ln">ROOM・STREAM</span><span class="lp n">¥700</span><span class="ls">ココフォリアと OBS 向け</span></a></li>
-      <li><a href="#free"><span class="ln">お試し</span><span class="lp f">無料</span><span class="ls">見本・HUD・MOD</span></a></li>
-      <li><a href="#field-notes"><span class="ln">Field Notes</span><span class="lp n">$29</span><span class="ls">ローカルエージェントの本</span></a></li>
-      <li><a href="#commissions"><span class="ln">受注制作</span><span class="lp q">見積り</span><span class="ls">MOD と HUD の制作</span></a></li>
-      <li><a href="#setup"><span class="ln">設定代行</span><span class="lp q">見積り</span><span class="ls">Claude Code をお使いの機へ</span></a></li>
-    </ul>
-    </div>
-  </nav>
-
-  <section class="sec" id="packs" aria-labelledby="packs-title">
-    <div class="wrap packs">
-      <div class="ax" aria-hidden="true"><b>A</b></div>
-      <div class="sh">
-        <h2 class="h2" id="packs-title">商品</h2>
-        <p>タイムラインに置くだけで使える素材と、画面を組み立てるための部品です。お支払いはすべて BOOTH で、日本円で行えます。</p>
-      </div>
-
-      <article class="prod" id="fui">
-        <a class="media reg" href="https://vectormods.booth.pm/items/9040927" rel="noopener" aria-label="透過SF風HUD素材パックを BOOTH で見る">
-          <img src="../assets/fui-themes.jpg" width="1000" height="750" alt="FUI Pack の12テーマを並べた一覧" loading="lazy" decoding="async">
-        </a>
-        <div class="info">
-          <div class="say">
-            <h3 class="h3">透過SF風HUD素材パック 12テーマ</h3>
-            <p class="price">¥2,980</p>
-            <p>動画や配信に重ねて使う透過の HUD 素材です。1テーマにつき、全画面の 4K PNG、部品の PNG、アルファ付きの4秒動画2本が入っています。</p>
-          </div>
-          <div class="buy">
-            <ul class="facts">
-              <li>GLOW 版と ADD 版の PNG・WebM</li>
-              <li>アルファ付きの ProRes 4444 動画</li>
-              <li>プラグインもプロジェクトファイルも不要。タイムラインに置くだけです</li>
-            </ul>
-            <div class="cta"><a class="btn pri ext" href="https://vectormods.booth.pm/items/9040927" rel="noopener">BOOTH で買う ¥2,980</a></div>
-          </div>
-        </div>
-      </article>
-
-      <article class="prod flip" id="ui-kit">
-        <a class="media reg" href="https://vectormods.booth.pm/items/9081901" rel="noopener" aria-label="SF風HUDダッシュボード UI キットを BOOTH で見る">
-          <img src="../assets/ja-uikit.jpg" width="760" height="570" alt="SF風HUDダッシュボード UI キットの表紙" loading="lazy" decoding="async">
-        </a>
-        <div class="info">
-          <div class="say">
-            <h3 class="h3">SF風HUDダッシュボード UI キット</h3>
-            <p class="price">¥3,980</p>
-            <p>HTML と CSS だけで組める、計器盤のような画面の部品集です。フレームワークは要りません。</p>
-          </div>
-          <div class="buy">
-            <ul class="facts">
-              <li>部品23種。色や寸法は CSS 変数で調整できます</li>
-              <li>暗いガラスと明るい製図の2テーマ</li>
-              <li>画面例3種と部品一覧付き</li>
-            </ul>
-            <div class="cta"><a class="btn pri ext" href="https://vectormods.booth.pm/items/9081901" rel="noopener">BOOTH で買う ¥3,980</a></div>
-          </div>
-        </div>
-      </article>
-
-      <div class="pair">
-        <article id="room">
-          <a class="media reg" href="https://vectormods.booth.pm/items/9082139" rel="noopener" aria-label="VECTOR ROOM HUD を BOOTH で見る">
-            <img src="../assets/ja-room.jpg" width="760" height="570" alt="VECTOR ROOM HUD のココフォリア用素材の見本" loading="lazy" decoding="async">
-          </a>
-          <div class="info">
-            <h3 class="h3">VECTOR ROOM HUD</h3>
-            <p class="price">¥700</p>
-            <p>ココフォリアの部屋を、計器盤のような空間に変える素材セットです。背景・前景・カットイン・パネル・マーカーを2テーマ分収録しています。</p>
-            <div class="cta"><a class="btn pri ext" href="https://vectormods.booth.pm/items/9082139" rel="noopener">BOOTH で買う ¥700</a></div>
-          </div>
-        </article>
-        <article id="stream">
-          <a class="media reg" href="https://vectormods.booth.pm/items/9082154" rel="noopener" aria-label="VECTOR STREAM HUD を BOOTH で見る">
-            <img src="../assets/ja-stream.jpg" width="760" height="570" alt="VECTOR STREAM HUD の OBS 配信オーバーレイの見本" loading="lazy" decoding="async">
-          </a>
-          <div class="info">
-            <h3 class="h3">VECTOR STREAM HUD</h3>
-            <p class="price">¥700</p>
-            <p>OBS 用の配信オーバーレイ（1920x1080）です。カメラ枠・チャット枠・待機画面・テロップ帯・透過 WebM を2テーマ分収録しています。</p>
-            <div class="cta"><a class="btn pri ext" href="https://vectormods.booth.pm/items/9082154" rel="noopener">BOOTH で買う ¥700</a></div>
-          </div>
-        </article>
-      </div>
-
-      <p class="pointer">ほかの商品は <a class="lnk ext" href="https://vectormods.booth.pm/" rel="noopener">BOOTH のショップ</a>にあります。動く様子は <a class="lnk ext" href="https://youtu.be/TIPVX3ZOXBI" rel="noopener">YouTube の動画</a>でご覧いただけます（登録不要）。</p>
-    </div>
-  </section>
-
-  <section class="sec" id="free" aria-labelledby="free-title">
-    <div class="wrap side">
-      <div class="ax" aria-hidden="true"><b>B</b></div>
-      <div class="sh">
-        <h2 class="h2" id="free-title">無料で試す</h2>
-        <p>買う前に、お手元の画面で確かめられます。</p>
-      </div>
-      <table class="sched">
-        <thead>
-          <tr><th scope="col">品目</th><th scope="col">内容</th><th scope="col" class="cost">値段</th><th scope="col">場所</th></tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td class="item">ROOM HUD 無料見本</td>
-            <td class="use">VECTOR ROOM HUD の見本です。買う前に、ココフォリアの部屋へ置いて確かめられます。</td>
-            <td class="cost">¥0</td>
-            <td class="where"><a class="lnk ext" href="https://vectormods.booth.pm/items/9082160" rel="noopener">BOOTH</a></td>
-          </tr>
-          <tr>
-            <td class="item">STREAM HUD 無料見本</td>
-            <td class="use">VECTOR STREAM HUD の見本です。買う前に、OBS の画面へ置いて確かめられます。</td>
-            <td class="cost">¥0</td>
-            <td class="where"><a class="lnk ext" href="https://vectormods.booth.pm/items/9082166" rel="noopener">BOOTH</a></td>
-          </tr>
-          <tr>
-            <td class="item">FUI Pack 無料見本</td>
-            <td class="use">全画面の HUD、レーダーと照準の部品、アルファ付きの4秒ループ動画の4点です。お支払いの金額は自由に決められます。</td>
-            <td class="cost">$0+</td>
-            <td class="where"><a class="lnk ext" href="https://tomnexttech.gumroad.com/l/vector-fui-free-sample" rel="noopener">Gumroad</a></td>
-          </tr>
-          <tr>
-            <td class="item">VECTOR HUD</td>
-            <td class="use">Minecraft 用の映画風 HUD です。方位・体力・エリトラの航路計画・ホロマップ・鉱石の探索を、ゲームの中でその場で描きます。クライアントに入れるだけで動きます。</td>
-            <td class="cost">無料</td>
-            <td class="where"><a class="lnk ext" href="https://www.curseforge.com/minecraft/mc-mods/vector-hud" rel="noopener">CurseForge</a></td>
-          </tr>
-          <tr>
-            <td class="item">VECTOR HOLOGRAM ITEMS</td>
-            <td class="use">Minecraft 用のホログラムの工房ブロック51種です。透明モニター・プロジェクター・ホロ作業台・セントリータレットなどを収録しています。サーバーとクライアントの両方に入れてください。</td>
-            <td class="cost">無料</td>
-            <td class="where"><a class="lnk ext" href="https://www.curseforge.com/minecraft/mc-mods/vector-items" rel="noopener">CurseForge</a></td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-    <div class="wrap">
-      <article class="prod" id="butterfingers">
-        <a class="media reg" href="https://www.curseforge.com/minecraft/mc-mods/butterfingers" rel="noopener" aria-label="CurseForge の BUTTERFINGERS">
-          <img src="../assets/butterfingers-cradle-fa.gif" width="604" height="419" alt="BUTTERFINGERS のモデルビューアで歩く CRADLE-FA。前腕ごとに機関砲を持つ、暗い色の装甲の機体" loading="lazy" decoding="async">
-        </a>
-        <div class="info">
-          <h3 class="h3">BUTTERFINGERS</h3>
-          <p class="price">無料<small>MOD</small></p>
-          <p>Minecraft に、乗れる機体と装甲列車と外骨格を足す MOD です。機体に乗り込んで撃ち、列車に乗れます。</p>
-          <ul class="facts">
-            <li>乗れる機体は CRADLE-FA・Night Jar Mk2・Spider Quad</li>
-            <li>双砲の先頭車・展開する斜路の貨車・最後尾車がある装甲列車</li>
-            <li>UDF 外骨格を着て、歩く・走る・跳ぶ・狙う</li>
-            <li>Fabric・NeoForge・Forge 向け</li>
-            <li>CurseForge で 11,437 ダウンロード（2026年12月8日）</li>
-          </ul>
-          <div class="cta"><a class="btn pri ext" href="https://www.curseforge.com/minecraft/mc-mods/butterfingers" rel="noopener">CurseForge で無料で入れる</a></div>
-          <p class="alt">対応する Minecraft の版は CurseForge のページで選べます。</p>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <section class="sec" id="claude-code" aria-labelledby="cc-title">
-    <div class="wrap cc cc4">
-      <div class="ax" aria-hidden="true"><b>C</b></div>
-      <div class="sh">
-        <h2 class="h2" id="cc-title">Claude Code を使う方へ</h2>
-        <p>権限と決まりのための無料の道具が二つ、ローカルエージェントの運用記録、開発中のデスクトップ環境です。</p>
-      </div>
-
-      <article class="entry" id="gate">
-        <div>
-          <h3 class="h3">VECTOR GATE</h3>
-          <p class="status">オープンソース（Apache-2.0）</p>
-        </div>
-        <div class="body">
-          <p class="price">無料</p>
-          <p>Claude Code がツールを呼び出すたびに、その手前で可否を判定するフックです。LLM は使わず、標準ライブラリだけの Python で書いているので、規則は読んで確かめられる短さに収まっています。判定はすべてログに追記され、各行が直前の行の SHA-256 を持ちます。</p>
-          <div class="three">
-            <div class="d"><b>Deny</b><span>秘密情報の読み取り、ディスクの初期化、レジストリへの書き込み、ゲート自体の変更</span></div>
-            <div class="a"><b>Ask</b><span>削除、git push、&gt; による上書き、PC の外へのデータ送信</span></div>
-            <div class="s"><b>Silent</b><span>それ以外。ゲートが黙っていても、許可したことにはなりません。</span></div>
-          </div>
-          <div class="cta"><a class="btn pri ext" href="https://github.com/tomnexttech/vector-gate" rel="noopener">GitHub で見る</a></div>
-        </div>
-      </article>
-
-      <article class="entry" id="rules-router">
-        <div>
-          <h3 class="h3">Rules Router</h3>
-          <p class="status">オープンソース（MIT）</p>
-        </div>
-        <div class="body">
-          <p class="price">無料</p>
-          <p>場面ごとの決まりを Claude Code に差し込む道具です。毎回すべての決まりを読ませず、その場面に合う決まりだけを渡します。</p>
-          <ul class="facts">
-            <li>無料で、MIT ライセンスです</li>
-            <li>ソースと入れ方は GitHub にあります</li>
-          </ul>
-          <div class="cta"><a class="btn pri ext" href="https://github.com/tomnexttech/claude-code-rules-router" rel="noopener">GitHub で見る</a></div>
-        </div>
-      </article>
-
-      <article class="entry" id="field-notes">
-        <div>
-          <h3 class="h3">Agent Fleet Field Notes</h3>
-          <p class="status">英語の本（HTML と PDF）</p>
-        </div>
-        <div class="body">
-          <p class="price">$29<small>book</small></p>
-          <p>1台の PC で約15体のローカルエージェントを動かした記録です。2026年7月28日から8月23日までに20件の失敗を記録しましたが、その大半は例外を一度も出しませんでした。全9章で、検索・記憶・監督・テスト・出荷を扱います。付録には、日付と数値を添えた20件の失敗と、10のチェックリストを収めています。</p>
-          <p>すべての主張に measured・chosen・unverified のいずれかの札を付けています。運用者もエージェント群も一組だけなので、多くの主張は標本数1に基づいています。</p>
-          <ul class="facts">
-            <li>約15,000語、US Letter で56頁。英語のみ</li>
-            <li>付属のライブラリ <a class="lnk ext" href="https://github.com/tomnexttech/agentbus" rel="noopener">agentbus</a> は無料（MIT）</li>
-            <li>購入から30日以内なら全額返金</li>
-            <li>AI モデルや API の利用権は含みません</li>
-          </ul>
-          <div class="cta">
-            <a class="btn pri ext" href="https://tomnexttech.gumroad.com/l/agent-fleet-field-notes" rel="noopener">本を買う $29</a>
-            <a class="btn ext" href="https://tomnexttech.gumroad.com/l/agent-fleet-field-notes-kit" rel="noopener">本とキット $45</a>
-          </div>
-          <p class="alt">キットには outbound scanner・drift detector・supervisor templates が付きます。お支払いは Gumroad の画面で行います。Anthropic とは関係のない独立した出版物です。</p>
-        </div>
-      </article>
-
-      <article class="entry" id="deck">
-        <div>
-          <h3 class="h3">VECTOR DECK</h3>
-          <span class="tag">開発中・未発売</span>
-        </div>
-        <div class="body">
-          <p class="price">$129</p>
-          <p>お使いの Claude Code に、記憶・共有ルール・安全ゲート・音声を、ご自身の Windows PC 上で組み込みます。買い切りで月額料金はありません。順番待ちに登録した方は、発売時に $99 で購入できます。</p>
-          <ul class="facts">
-            <li>最初は Windows 版から</li>
-            <li>Claude Code はご自身で Anthropic から入れてください</li>
-            <li>登録しても購入の義務はありません</li>
-          </ul>
-          <div class="cta"><a class="btn pri ext" href="https://tomnexttech.gumroad.com/l/qkjyi" rel="noopener">公開を知らせてもらう</a></div>
-        </div>
-      </article>
-    </div>
-    <div class="wrap">
-      <article class="entry next" id="setup">
-        <div>
-          <h3 class="h3">設定代行</h3>
-          <p class="status">お使いの機へ入れます</p>
-        </div>
-        <div class="body">
-          <p>Claude Code が、伝えた決まりを忘れてしまう。その直しを、あなたの機の、あなたのフォルダへ入れます。</p>
-          <dl class="parts">
-            <div><dt>決まり</dt><dd>決まりは一つのファイルに場面ごとに分けて置き、要る場面の一回だけ差し込まれます。</dd></div>
-            <div><dt>記憶</dt><dd>記憶は事実と経緯だけを、決まりと分けて置きます。</dd></div>
-            <div><dt>依頼のリスト</dt><dd>依頼のリストは、頼んだ事が残っているのに「できました」と言われるのを止めます。</dd></div>
-            <div><dt>パスのゲート</dt><dd>パスのゲートは、指定した場所への新しい作業ファイルを止めます。</dd></div>
-          </dl>
-          <p class="alt">決まりを場面ごとに分ける部分だけなら、無料の <a class="lnk" href="#rules-router">Rules Router</a> を GitHub に置いています。</p>
-          <ul class="facts">
-            <li>Python・JSON・Markdown だけです。アカウントもサーバーも要りません。</li>
-            <li>設定は先にバックアップを取り、外す命令は足した行だけを消します</li>
-            <li>一時間の遠隔の導入、または、それに加えてあなたの仕事に合わせた決まり20件と30日の直しを付けた形</li>
-            <li>API キーやパスワードは、求めません、読みません、預かりません</li>
-            <li>内容を伺って見積もり。独立した個人で、Anthropic とは無関係です。</li>
-          </ul>
-          <div class="cta">
-            <a class="btn pri ext" href="https://www.patreon.com/VECTORMODS" rel="noopener">Patreon でメッセージ</a>
-            <a class="btn ext" href="https://github.com/tomnexttech/vector-store/issues/new" rel="noopener">GitHub で issue を立てる</a>
-          </div>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <section class="sec" id="commissions" aria-labelledby="com-title">
-    <div class="wrap cc">
-      <div class="ax" aria-hidden="true"><b>D</b></div>
-      <div class="sh">
-        <h2 class="h2" id="com-title">受注制作</h2>
-        <p>Minecraft の MOD と HUD を、三つの規模でお受けします。どれも内容を伺って見積もります。</p>
-      </div>
-      <article class="entry" id="com-small">
-        <div>
-          <figure class="thumb reg"><img src="../assets/commission-small.jpg" width="604" height="418" alt="HUD のテーマの見本。暗い地に、扇形の計器・方位のレーダー・照準が水色や青や緑で並ぶ" loading="lazy" decoding="async"></figure>
-          <h3 class="h3">小</h3>
-          <p class="status">目安は3〜7日</p>
-        </div>
-        <div class="body">
-          <p>VECTOR HUD の作風での新しい HUD のテーマ、既存の物の色替えや配置替え、または小さな機能一つです。新しい表示、キー割り当て、設定項目などを指します。</p>
-          <p>画面のどこに何を出したいかを伺い、先にスクリーンショットを、その後に jar をお渡しします。</p>
-        </div>
-      </article>
-      <article class="entry" id="com-medium">
-        <div>
-          <figure class="thumb reg"><img src="../assets/commission-medium.jpg" width="604" height="418" alt="BUTTERFINGERS のモデルビューアに立つ Night Jar Mk2。側面に砲を持つ二脚の機体" loading="lazy" decoding="async"></figure>
-          <h3 class="h3">中</h3>
-          <p class="status">目安は1〜2週間</p>
-        </div>
-        <div class="body">
-          <p>機体一つ、乗り物一つ、またはアイテム一式を、モデル・テクスチャ・音・挙動まで作ります。BUTTERFINGERS の機体一台を思い浮かべてください。歩き、操縦席があり、撃ちます。</p>
-          <p>参考資料と決まり（強さ、作り方や入手の仕方）を送っていただき、中間でゲーム内の動画をお見せします。</p>
-        </div>
-      </article>
-      <article class="entry" id="com-large">
-        <div>
-          <figure class="thumb reg"><img src="../assets/commission-large.jpg" width="604" height="418" alt="製図の格子の上に伸びる、BUTTERFINGERS の九両編成の装甲列車" loading="lazy" decoding="async"></figure>
-          <h3 class="h3">大</h3>
-          <p class="status">目安は3〜6週間</p>
-        </div>
-        <div class="body">
-          <p>あなたのサーバーや modpack のための MOD です。世界観、バランス、設定、ほかに入れている MOD との連携まで合わせます。</p>
-          <p>まず、お互いが同意する一枚の仕様書から始めます。段階ごとにお渡しするので、最後のお支払いの前にサーバーで試せます。</p>
-        </div>
-      </article>
-    </div>
-    <div class="wrap">
-      <div class="flow">
-        <div>
-          <h3 class="h3">進め方</h3>
-          <ol class="steps">
-            <li>作りたい物、使っている Minecraft の版とローダー、必要な時期を書いて送ってください。</li>
-            <li>範囲・金額・日程をお返事します。</li>
-            <li>前金を50%いただきます。着手は入金の後です。</li>
-            <li>プレビューをお渡しします。小は画像、中と大は動画です。</li>
-            <li>修正は段階ごとに一回です。範囲が変わる時は、新しい見積もりになります。</li>
-            <li>残りの50%をお支払いいただき、完成した jar と、私が書いた部分のソースをお渡しします。</li>
-          </ol>
-        </div>
-        <div>
-          <h3 class="h3">お知らせ</h3>
-          <ul class="rules know">
-            <li>プレビューの段階でお気に召さなければ、かかった時間分として前金をいただき、そこで終わりにします。</li>
-            <li>MOD のページや Discord に、作り手として一行ご記載いただければ幸いです。名前を出したくない場合は、ご依頼の時にお伝えください。</li>
-            <li class="no">お受けしない物: 他の作者のモデルやテクスチャの複製、映画会社の名前やロゴの使用、他人のサーバーを壊すための物</li>
-          </ul>
-        </div>
-      </div>
-      <div class="cta">
-        <a class="btn pri ext" href="https://www.patreon.com/VECTORMODS" rel="noopener">Patreon でメッセージ</a>
-        <a class="btn ext" href="https://github.com/tomnexttech/vector-store/issues/new" rel="noopener">GitHub で issue を立てる</a>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec" id="license" aria-labelledby="license-title">
-    <div class="wrap">
-      <div class="ax" aria-hidden="true"><b>E</b></div>
-      <div class="sh">
-        <h2 class="h2" id="license-title">使用許諾とよくある質問</h2>
-        <p>動画・配信・ゲームなど、完成した作品の中でお使いいただけます。素材そのものの再配布・転売はできません。詳しくは各商品ページをご覧ください。</p>
-      </div>
-      <div class="faq">
-        <details>
-          <summary>プラグインは必要ですか</summary>
-          <p>必要ありません。PNG や動画を、映像の上のトラックに置くだけです。プロジェクトファイルもプラグインも不要で、FUI Pack は After Effects のテンプレートではありません。</p>
-        </details>
-        <details>
-          <summary>受託の仕事に使えますか</summary>
-          <p>使えます。完成した作品を依頼主へ納品できます。依頼主が素材ファイルそのものを必要とする場合は、依頼主ご自身で使用許諾をご購入ください。</p>
-        </details>
-        <details>
-          <summary>UI キットにフレームワークは必要ですか</summary>
-          <p>必要ありません。HTML と CSS と、依存のない小さなスクリプトだけです。フォントは同梱していません。Bahnschrift か DIN があればそれを、なければ system-ui を使います。</p>
-        </details>
-        <details>
-          <summary>Field Notes は日本語で読めますか</summary>
-          <p>いいえ、英語版のみです。</p>
-        </details>
-      </div>
-    </div>
-  </section>
-
+<script>document.documentElement.classList.add('js');var h=location.hash;if(/^#(commissions|com-|setup|claude-code|gate|rules-router|field-notes|deck|license)/.test(h))location.replace('works.html'+h)</script>
+<a class="skip" href="#shop">本文へ</a>
+<section class="hero"><div class="pin">
+<div class="sheet paper"><picture><source media="(max-aspect-ratio:4/5)" srcset="../assets/v2/paper_m.webp"><img src="../assets/v2/paper_w.webp" alt="" decoding="async" fetchpriority="high"></picture><svg class="draw" aria-hidden="true"></svg>
+<header class="top"><a class="brand" href="./">VECTOR MODS</a><a href="#holograms" class="w">ホログラム</a><a href="#shop">品の一覧</a><a href="works.html">頼む</a><a href="../" hreflang="en">English</a></header>
+<div class="say"><h1>図面を、<wbr>ホログラムに。</h1><div class="lead"><p>ホログラムと計器盤の、絵と道具を作っています。</p><a class="go" href="#shop">品を見る</a><a class="lk" href="#holograms">12 体を回す</a></div></div></div>
+<div class="sheet holo" aria-hidden="true"><picture><source media="(max-aspect-ratio:4/5)" srcset="../assets/v2/dark_m.webp"><img src="../assets/v2/dark_w.webp" alt="" decoding="async" fetchpriority="high"></picture><video muted loop playsinline preload="metadata"><source src="../assets/v2/dark_m.mp4" media="(max-aspect-ratio:4/5)" type="video/mp4"><source src="../assets/v2/dark_w.mp4" type="video/mp4"></video><picture><source media="(max-aspect-ratio:4/5)" srcset="../assets/v2/hot_m.webp"><img class="hot" src="../assets/v2/hot_w.webp" alt=""></picture><svg class="draw"></svg></div>
+<div class="cut" aria-hidden="true"><i></i><b></b><p><span>0</span>本の線が、この高さを通る</p></div>
+</div></section>
+<main>
+<section class="dark turn" id="holograms">
+<div class="tsay"><h2>回して、止める。</h2><p>12 体とも、いま作っている道具の中に入っています。横へ引くと回ります。</p></div>
+<video class="on" muted loop playsinline preload="none" poster="../assets/v2/turn_globe.webp"></video><video muted loop playsinline preload="none"></video>
+<div class="dial" role="group" aria-label="ホログラムを選ぶ"><svg class="ring" viewBox="0 0 1000 1000" aria-hidden="true"></svg><div class="names"></div><i class="pt"></i></div>
+<div class="deg" aria-hidden="true">0°</div>
+</section>
+<section class="dark own">
+<div class="head"><h2>自分の 3D も、<br>そのまま光になる。</h2><p>Blender や CAD から書き出したファイルを置くだけです。計算は手元の PC の中で終わり、どこへも送られません。</p></div>
+<div class="ui"><img src="../assets/v2/ui.webp" width="2400" height="1350" alt="" loading="lazy" decoding="async"><i></i><i></i><i></i><i></i>
+<svg viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true"><path d="M12 116H-15V1019H-5M293 908V992M986 232H1015V1019H905"/></svg></div>
+<div class="pins"><div><h3>OBJ・STL・GLB を置く</h3><p>線と点、線だけ、点だけ、輪切りの四通りに描き分けます。</p></div><div><h3>回して、向きを決める</h3><p>ゆらす、一周する、止める。長さは 4 秒から 12 秒まで。</p></div><div><h3>色、ぼけ、ピントを動かす</h3><p>背景が透明の PNG と連番、重ねるための MP4 を、4K まで書き出せます。</p></div></div>
+<div class="csv"><div><h2>表も、立ち上がる。</h2><p>CSV を置くと、一番高い所に自分で印が付きます。</p><table><thead><tr><th scope="col"></th><th scope="col">8時</th><th scope="col">9時</th><th scope="col">10時</th><th scope="col">11時</th><th scope="col">12時</th><th scope="col">13時</th><th scope="col">14時</th><th scope="col">15時</th><th scope="col">16時</th><th scope="col">17時</th><th scope="col">18時</th><th scope="col">19時</th><th scope="col">20時</th><th scope="col">21時</th><th scope="col">22時</th><th scope="col">23時</th></tr></thead><tbody><tr><th scope="row">1月</th><td>56</td><td>60</td><td>71</td><td>190</td><td>333</td><td class=hi>380</td><td>200</td><td>80</td><td>103</td><td>184</td><td>300</td><td class=hi>390</td><td>299</td><td>176</td><td>101</td><td>73</td></tr><tr><th scope="row">2月</th><td>64</td><td>70</td><td>73</td><td>174</td><td class=hi>377</td><td>355</td><td>189</td><td>92</td><td>111</td><td>212</td><td class=hi>376</td><td class=hi>438</td><td class=hi>375</td><td>201</td><td>87</td><td>64</td></tr><tr><th scope="row">3月</th><td>42</td><td>72</td><td>90</td><td>179</td><td>351</td><td>360</td><td>182</td><td>87</td><td>116</td><td>224</td><td>369</td><td class=max>460</td><td class=hi>379</td><td>199</td><td>110</td><td>76</td></tr><tr><th scope="row">4月</th><td>51</td><td>58</td><td>87</td><td>197</td><td class=hi>378</td><td>357</td><td>180</td><td>94</td><td>85</td><td>206</td><td>373</td><td class=hi>446</td><td>369</td><td>199</td><td>104</td><td>49</td></tr><tr><th scope="row">5月</th><td>69</td><td>56</td><td>78</td><td>183</td><td>350</td><td>339</td><td>185</td><td>97</td><td>86</td><td>176</td><td>327</td><td class=hi>395</td><td>324</td><td>182</td><td>82</td><td>65</td></tr><tr><th scope="row">6月</th><td>53</td><td>46</td><td>74</td><td>209</td><td>330</td><td class=hi>375</td><td>195</td><td>80</td><td>80</td><td>154</td><td>267</td><td>320</td><td>283</td><td>171</td><td>97</td><td>51</td></tr><tr><th scope="row">7月</th><td>65</td><td>58</td><td>77</td><td>172</td><td>352</td><td>357</td><td>208</td><td>101</td><td>80</td><td>133</td><td>199</td><td>248</td><td>218</td><td>121</td><td>86</td><td>67</td></tr><tr><th scope="row">8月</th><td>46</td><td>67</td><td>90</td><td>211</td><td>357</td><td>372</td><td>174</td><td>85</td><td>70</td><td>86</td><td>141</td><td>166</td><td>162</td><td>100</td><td>62</td><td>61</td></tr><tr><th scope="row">9月</th><td>50</td><td>52</td><td>83</td><td>193</td><td>321</td><td>350</td><td>195</td><td>90</td><td>63</td><td>93</td><td>129</td><td>135</td><td>129</td><td>85</td><td>75</td><td>52</td></tr><tr><th scope="row">10月</th><td>63</td><td>56</td><td>91</td><td>207</td><td class=hi>375</td><td>368</td><td>184</td><td>72</td><td>53</td><td>76</td><td>116</td><td>156</td><td>136</td><td>98</td><td>66</td><td>42</td></tr><tr><th scope="row">11月</th><td>55</td><td>46</td><td>98</td><td>175</td><td>367</td><td>330</td><td>189</td><td>84</td><td>68</td><td>101</td><td>158</td><td>185</td><td>148</td><td>111</td><td>69</td><td>61</td></tr><tr><th scope="row">12月</th><td>44</td><td>64</td><td>86</td><td>197</td><td>330</td><td>340</td><td>179</td><td>102</td><td>85</td><td>141</td><td>207</td><td>245</td><td>211</td><td>126</td><td>84</td><td>73</td></tr></tbody></table></div><video muted playsinline loop preload="none" src="../assets/v2/data.mp4"></video></div>
+<div class="state"><p>この道具は、BOOTH に出す準備をしています。</p><a class="go" href="#shop">いま買える物を見る</a></div>
+</section>
+<section class="sheet2" id="shop"><h2>品の一覧</h2>
+<div class="shelf" id="free"><div class="list"><h3>Claude Code の道具</h3><a class="row" id="agent" href="https://vectormods.booth.pm/items/9502835" rel="noopener" data-at="BOOTH で買う"><span class="nm">Studio Agent Pro</span><span class="pr">¥2,980</span><span class="ds">名前と性格を選んで入れる、自分専用のエージェント。人格 5 つとスキル 27 個。</span><img src="../assets/v2/agent.webp" width="1280" height="720" alt="" loading="lazy" decoding="async"></a><a class="row" id="hooks" href="https://vectormods.booth.pm/items/9347621" rel="noopener" data-at="BOOTH で買う"><span class="nm">決まりを毎回効かせるフック</span><span class="pr">¥1,980</span><span class="ds">一度伝えた決まりを、次の会話でも守らせます。</span><img src="../assets/v2/hooks.webp" width="1280" height="720" alt="" loading="lazy" decoding="async"></a><h3>画面の部品</h3><a class="row" id="ui-kit-2" href="https://vectormods.booth.pm/items/9093497" rel="noopener" data-at="BOOTH で買う"><span class="nm">SF風HUD UI キット 2</span><span class="pr">¥5,980</span><span class="ds">計器、図面、地形の板、警報。HTML と CSS だけです。</span><img src="../assets/v2/kit2.webp" width="1280" height="720" alt="" loading="lazy" decoding="async"></a><a class="row" id="ui-kit" href="https://vectormods.booth.pm/items/9081901" rel="noopener" data-at="BOOTH で買う"><span class="nm">SF風HUD UI キット</span><span class="pr">¥3,980</span><span class="ds">ダッシュボードの部品 23 種。フレームワークは要りません。</span><img src="../assets/v2/kit1.webp" width="1280" height="720" alt="" loading="lazy" decoding="async"></a><h3>重ねる素材</h3><a class="row" id="room" href="https://vectormods.booth.pm/items/9082139" rel="noopener" data-at="BOOTH で買う" data-v="room.mp4"><span class="nm">VECTOR ROOM HUD</span><span class="pr">¥700</span><span class="ds">ココフォリアの部屋を SF の指令室に。動く素材 44 点と静止画 41 点。</span><img src="../assets/v2/room.webp" width="1280" height="720" alt="" loading="lazy" decoding="async"></a><a class="row" id="stream" href="https://vectormods.booth.pm/items/9082154" rel="noopener" data-at="BOOTH で買う"><span class="nm">VECTOR STREAM HUD</span><span class="pr">¥700</span><span class="ds">OBS の配信画面。カメラ枠、チャット枠、待機画面、テロップ帯。</span><img src="../assets/v2/stream.webp" width="1280" height="720" alt="" loading="lazy" decoding="async"></a><a class="row" id="fui" href="https://vectormods.booth.pm/items/9040927" rel="noopener" data-at="BOOTH で買う"><span class="nm">透過SF風HUD素材 12テーマ</span><span class="pr">¥2,980</span><span class="ds">4K の透過 PNG とアルファ付き動画。編集ソフトのトラックに置くだけです。</span><img src="../assets/v2/fui.webp" width="1280" height="720" alt="" loading="lazy" decoding="async"></a><h3>Minecraft の無料 MOD</h3><a class="row" id="butterfingers" href="https://www.curseforge.com/minecraft/mc-mods/butterfingers" rel="noopener" data-at="CurseForge で入れる" data-v="bf.mp4"><span class="nm">BUTTERFINGERS</span><span class="pr">無料</span><span class="ds">乗って戦える二脚機、飛行機、装甲列車、外骨格。</span><img src="../assets/v2/bf.webp" width="1280" height="720" alt="" loading="lazy" decoding="async"></a><a class="row" id="hud" href="https://www.curseforge.com/minecraft/mc-mods/vector-hud" rel="noopener" data-at="CurseForge で入れる" data-v="hud.mp4"><span class="nm">VECTOR HUD</span><span class="pr">無料</span><span class="ds">映画のような計器を、ゲームの中でその場で描きます。</span><img src="../assets/v2/hud.webp" width="1280" height="720" alt="" loading="lazy" decoding="async"></a><a class="row" id="items" href="https://www.curseforge.com/minecraft/mc-mods/vector-items" rel="noopener" data-at="CurseForge で入れる"><span class="nm">VECTOR HOLOGRAM ITEMS</span><span class="pr">無料</span><span class="ds">街が立体で浮かぶ地図と、ホログラムの作業台やモニター。</span><img src="../assets/v2/items.webp" width="1280" height="720" alt="" loading="lazy" decoding="async"></a><p class="try">買う前の見本: <a class="lk" href="https://vectormods.booth.pm/items/9082160" rel="noopener">ROOM HUD</a>、<a class="lk" href="https://vectormods.booth.pm/items/9082166" rel="noopener">STREAM HUD</a>、<a class="lk" href="https://tomnexttech.gumroad.com/l/vector-fui-free-sample" rel="noopener">透過 HUD 素材</a></p></div><div class="eye" aria-hidden="true"><div class="glass"></div><p></p></div><svg class="wire" aria-hidden="true"></svg></div>
+</section>
+<section class="ask"><a href="works.html#commissions"><b>MOD と HUD を頼む</b><span>小さな機能から、サーバーのための MOD 一本まで。</span></a><a href="works.html#setup"><b>Claude Code の設定を頼む</b><span>決まりと記憶の仕組みを、お使いの機へ入れます。</span></a><a href="works.html#gate"><b>無料の道具</b><span>権限のゲートと、決まりを場面で分ける道具。どちらもオープンソースです。</span></a><a href="works.html#license"><b>使ってよい範囲</b><span>仕事の動画や配信にも使えます。素材だけの再配布はできません。</span></a></section>
 </main>
-
-<footer class="tb">
-  <div class="wrap">
-    <div class="tb-grid">
-      <div><span class="tb-k">Project</span><span class="tb-v">VECTOR MODS store</span></div>
-      <div><span class="tb-k">Drawn</span><span class="tb-v">VECTOR</span></div>
-      <div><span class="tb-k">Date</span><span class="tb-v">2026-12</span></div>
-      <div><span class="tb-k">Sheet</span><span class="tb-v"><a href="../" lang="en" hreflang="en">EN</a> / <a href="./" aria-current="page">JA</a></span></div>
-    </div>
-    <div class="tb-links">
-      <a href="https://vectormods.booth.pm/" rel="noopener">BOOTH</a>
-      <a href="https://www.curseforge.com/minecraft/mc-mods/vector-hud" rel="noopener">CurseForge</a>
-      <a href="https://github.com/tomnexttech" rel="noopener">GitHub</a>
-      <a href="https://youtu.be/TIPVX3ZOXBI" rel="noopener">YouTube</a>
-      <a href="https://www.patreon.com/VECTORMODS" rel="noopener">Patreon</a>
-    </div>
-    <p>VECTOR MODS は、HUD の絵と道具を作る匿名のスタジオです。Minecraft 用の無料 MOD も3本、CurseForge で公開しています。</p>
-    <p lang="en">Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</p>
-    <p>© 2026 VECTOR MODS. All rights reserved except as licensed with each product.</p>
-  </div>
-</footer>
-
-<script>
-(function(){var b=document.querySelector('.tt');if(!b)return;var r=document.documentElement;
-function cur(){return r.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}
-function lab(){b.setAttribute('aria-pressed',cur()==='dark'?'true':'false')}
-b.addEventListener('click',function(){var n=cur()==='dark'?'light':'dark';r.dataset.theme=n;try{localStorage.setItem('vx-theme',n)}catch(e){}lab()});lab()})();
-</script>
+<footer class="foot"><nav><a class="lk" href="https://vectormods.booth.pm/" rel="noopener">BOOTH</a><a class="lk" href="https://tomnexttech.gumroad.com/" rel="noopener">Gumroad</a><a class="lk" href="https://www.curseforge.com/minecraft/mc-mods/vector-hud" rel="noopener">CurseForge</a><a class="lk" href="https://github.com/tomnexttech" rel="noopener">GitHub</a><a class="lk" href="https://youtu.be/TIPVX3ZOXBI" rel="noopener">YouTube</a><a class="lk" href="https://www.patreon.com/VECTORMODS" rel="noopener">Patreon</a></nav><p>VECTOR MODS は、ホログラムと HUD の絵と道具を作る匿名のスタジオです。Claude Code の道具は、Anthropic とは無関係の独立した物です。</p><p lang="en">Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</p><p>© 2026 VECTOR MODS</p></footer>
+<script type="application/json" id="lines">{"w":{"tot":14581,"n":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8,7,5,5,10,22,44,65,96,135,219,285,478,580,594,578,566,544,550,552,500,480,484,530,535,545,546,508,504,541,542,620,615,464,328,299,209,103,92,67,64,36,50,37,34,37,28,29,30,25,31,44,33,22,26,26,37,38,16,23,32,28,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"pts":{"fan":[0.4598,0.2523],"nose":[0.4013,0.566],"comb":[0.6503,0.3404],"turb":[0.7014,0.3074],"axis0":[0.3436,0.5911],"axis1":[0.7782,0.402]}},"m":{"tot":14581,"n":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,21,45,75,136,191,323,528,551,613,676,714,729,684,713,719,693,642,612,586,656,600,706,630,570,439,355,311,217,110,72,61,52,57,41,44,44,53,38,35,36,48,45,25,33,43,9,0,0,0,0,0],"pts":{"fan":[0.2357,0.5296],"nose":[0.1407,0.7499],"comb":[0.5783,0.5457],"turb":[0.6752,0.5101],"axis0":[0.0463,0.776],"axis1":[0.8309,0.5593]}}}</script>
+<script type="application/json" id="marks">[{"at": "nose", "left": 1, "to": [0.262, 0.47], "paper": "ファン 22 枚", "holo": "線は、形の角だけを拾う"}, {"at": "comb", "to": [0.735, 0.262], "tall": [0.6, 0.455], "paper": "燃焼器 18 個", "holo": "目印の色は選べる"}, {"at": "turb", "to": [0.772, 0.325], "paper": "タービン 3 段", "holo": "奥はレンズのようにぼける"}]</script>
+<script type="application/json" id="names">[["panels", "データの板"], ["columns", "立体の棒"], ["spectrum", "波の稜線"], ["network", "つながり"], ["helix", "らせん"], ["globe", "地球"], ["city", "街区"], ["terrain", "地形"], ["tower", "高層の建物"], ["turbine", "エンジン"], ["head", "頭部"], ["body", "人体"]]</script>
+<script src="../assets/v2/site.js?1"></script>
 </body>
 </html>

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en" data-assets="assets/v2/">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Commissions, Claude Code setup and license | VECTOR MODS</title>
+<meta name="description" content="Custom Minecraft mods and HUDs, Claude Code setup, open source tools, the Field Notes, and what the license allows.">
+<link rel="canonical" href="https://tomnexttech.github.io/vector-store/works.html">
+<link rel="alternate" hreflang="en" href="https://tomnexttech.github.io/vector-store/works.html">
+<link rel="alternate" hreflang="ja" href="https://tomnexttech.github.io/vector-store/ja/works.html">
+<link rel="alternate" hreflang="x-default" href="https://tomnexttech.github.io/vector-store/works.html">
+<meta name="theme-color" content="#f0f3f4">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="VECTOR MODS">
+<meta property="og:title" content="Commissions, Claude Code setup and license | VECTOR MODS">
+<meta property="og:description" content="Custom Minecraft mods and HUDs, Claude Code setup, open source tools, the Field Notes, and what the license allows.">
+<meta property="og:url" content="https://tomnexttech.github.io/vector-store/works.html">
+<meta property="og:image" content="https://tomnexttech.github.io/vector-store/assets/v2/og_en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/v2/site.css?1">
+</head>
+<body class="doc">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="./">VECTOR MODS</a><a href="./#holograms" class="w">Holograms</a><a href="./#shop">Shop</a><a href="works.html">Commissions</a><a href="ja/works.html">日本語</a></header>
+<main id="main"><div class="lead2"><h1>Commission, read, check.</h1><p>Custom work, the Claude Code tools, and what you may do with the files.</p></div>
+
+<section class="part" id="commissions"><h2>Commissions</h2><div class="in">
+<p>Custom Minecraft mods and HUDs, in three sizes. Every job is quoted per project.</p>
+<div class="fig" id="com-small"><img src="assets/commission-small.jpg" width="604" height="418" alt="Sample HUD themes" loading="lazy"><div><h3>Small<small>3 to 7 days</small></h3><p>A new HUD theme, a recolour or re-layout of an existing one, or one small feature. You tell me what should be on screen and where. I send a screenshot first, then the jar.</p></div></div>
+<div class="fig" id="com-medium"><img src="assets/commission-medium.jpg" width="604" height="418" alt="A two-legged walker with side guns" loading="lazy"><div><h3>Medium<small>1 to 2 weeks</small></h3><p>One mech, one vehicle, or one set of items, with models, textures, sounds and behaviour. You send references and the rules. I send an in-game video at the halfway point.</p></div></div>
+<div class="fig" id="com-large"><img src="assets/commission-large.jpg" width="604" height="418" alt="A nine-car armoured train" loading="lazy"><div><h3>Large<small>3 to 6 weeks</small></h3><p>A mod built for your server or modpack: your theme, your balance, your lore, and integration with the other mods you run. We start from a one-page spec, and I deliver in stages so you can test before the final payment.</p></div></div>
+<h3>How it goes</h3>
+<ol><li>You write what you want, which Minecraft version and loader you run, and when you need it.</li><li>I reply with a scope, a price and a date.</li><li>You pay 50% up front. Work starts when the deposit arrives.</li><li>I send a preview: screenshots for small work, video for medium and large.</li><li>You send one round of changes per stage. A change of scope is a new quote.</li><li>You pay the remaining 50%, and I send the final jar and the source for what I wrote.</li></ol>
+<h3>Good to know</h3>
+<ul><li>If you are not happy at the preview stage, I keep the deposit for the time spent and we stop there.</li><li>I would like a line on your mod page or Discord saying who made it. If you need it unbranded, say so when you ask.</li><li>Not taken: anything that copies another creator's models or textures, uses a film studio's names or logos, or is made to break other people's servers.</li></ul>
+<div class="acts"><a class="go" href="https://www.patreon.com/VECTORMODS" rel="noopener">Message on Patreon</a><a class="lk" href="https://github.com/tomnexttech/vector-store/issues/new" rel="noopener">Open a GitHub issue</a></div></div></section>
+<section class="part" id="setup"><h2>Claude Code setup</h2><div class="in">
+<p>Claude Code forgets what you told it. I set up a memory and rules system on your machine, in your folders, with your own rules written down once.</p>
+<dl><dt>Rules</dt><dd>They live in one file, split by situation, and the right ones go into the turn that needs them.</dd><dt>Memory</dt><dd>Facts and history, kept apart from the rules.</dd><dt>Request list</dt><dd>Stops the model from saying it is done while something you asked for is still open.</dd><dt>Path gate</dt><dd>Keeps new work files out of the folders you name.</dd></dl>
+<ul><li>Plain Python, JSON and Markdown. No account, no server.</li><li>Your settings are backed up first, and one command removes only what was added.</li><li>A one-hour guided setup, or the same plus 20 rules written for your own work and 30 days of fixes.</li><li>I never ask for, read or hold your API keys or passwords.</li></ul>
+<p class="sub">Priced on request. Independent, not affiliated with Anthropic.</p>
+<div class="acts"><a class="go" href="https://www.patreon.com/VECTORMODS" rel="noopener">Message on Patreon</a><a class="lk" href="https://github.com/tomnexttech/vector-store/issues/new" rel="noopener">Open a GitHub issue</a></div></div></section>
+<section class="part" id="claude-code"><h2>Claude Code tools</h2><div class="in">
+<h3 id="gate">VECTOR GATE</h3>
+<p>A permission hook in front of every Claude Code tool call. There is no LLM in the loop, only plain Python on the standard library. Every decision goes into a log where each line carries the SHA-256 of the line before it.</p>
+<dl><dt>Deny</dt><dd>Reading secrets, formatting a disk, writing the registry, changing the gate itself</dd><dt>Ask</dt><dd>Deleting, git push, overwriting with &gt;, sending data off the machine</dd><dt>Silent</dt><dd>Everything else. Silence never approves anything.</dd></dl>
+<p>Free, Apache-2.0. <a class="lk" href="https://github.com/tomnexttech/vector-gate" rel="noopener">View on GitHub</a></p>
+<h3 id="rules-router">Rules Router</h3>
+<p>Puts rules into Claude Code by situation, so each turn gets the rules that fit it and not the whole book.</p>
+<p>Free, MIT. <a class="lk" href="https://github.com/tomnexttech/claude-code-rules-router" rel="noopener">View on GitHub</a></p>
+<h3 id="field-notes">Agent Fleet Field Notes</h3>
+<p>Written after running about fifteen local agents on one workstation. Between 28 July and 23 August 2026, twenty failures were logged, and most of them never raised an exception. Nine chapters, the twenty failures dated with counts, and ten checklists.</p>
+<ul><li>About 15,000 words, 56 pages, HTML and PDF.</li><li>Every claim is tagged measured, chosen or unverified. It is one operator and one fleet, so most claims rest on a sample of one.</li><li>The companion library <a class="lk" href="https://github.com/tomnexttech/agentbus" rel="noopener">agentbus</a> is free under MIT.</li><li>Full refund within 30 days. No AI model or API access included.</li></ul>
+<div class="acts"><a class="go" href="https://tomnexttech.gumroad.com/l/agent-fleet-field-notes" rel="noopener">Buy the book, $29</a><a class="lk" href="https://tomnexttech.gumroad.com/l/agent-fleet-field-notes-kit" rel="noopener">Book and kit, $45</a></div>
+<p class="sub">The kit adds the outbound scanner, the drift detector and the supervisor templates.</p>
+<h3 id="deck">VECTOR DECK</h3>
+<p>Memory, shared rules, a safety gate and a voice for the Claude Code you already run, on your own Windows PC. It is in development and not for sale yet. The plan is a one-time $129, or $99 at launch for people on the waitlist. Joining commits you to nothing.</p>
+<p><a class="lk" href="https://tomnexttech.gumroad.com/l/qkjyi" rel="noopener">Get notified</a></p>
+</div></section>
+<section class="part" id="inside"><h2>What is inside</h2><div class="in">
+<h3>FUI Pack</h3>
+<dl><dt>Themes</dt><dd>APEX, DRAFT, GHOST, MONOCLE, SCAN, PLAIN, CLEAN, MINI, NANO, RAPTOR, STRATA, RELAY</dd><dt>Full HUD</dt><dd>3840 by 2160 transparent PNG</dd><dt>Parts</dt><dd>2048 by 2048 transparent PNG: reticle, radar, fan gauge, callout</dd><dt>Clips</dt><dd>1920 by 1080, 30 fps, 4 s, boot and loop, as ProRes 4444 and WebM VP9 with alpha</dd><dt>Versions</dt><dd>GLOW for the normal blend mode, ADD for Add or Screen</dd><dt>Works in</dt><dd>Premiere Pro, DaVinci Resolve, After Effects, Final Cut, or built into a game</dd></dl>
+<h3>UI Kit</h3>
+<dl><dt>Tokens</dt><dd>vx-tokens.css: colour, type scale, spacing, glass, corner size, timing</dd><dt>Components</dt><dd>vx.css: 23, from panel and big number to arc gauge, sparkline, radar, alarm and boot sequence</dd><dt>Script</dt><dd>vx.js: dependency-free. A value glows only when it actually changes.</dd><dt>Themes</dt><dd>Dark glass and a light drafting theme</dd><dt>Screens</dt><dd>Operations dashboard, monitor with a full-screen alarm, settings</dd></dl>
+</div></section>
+<section class="part" id="license"><h2>License and questions</h2><div class="in">
+<h3>You may</h3>
+<ul><li>Use the files in finished works, commercial or not: videos, films, streams, games, apps, presentations.</li><li>Do client work and deliver the finished work to your client.</li><li>Edit, recolour, crop and combine the files inside your finished work.</li><li>Build with the UI Kit across unlimited projects, for yourself or for clients, and sell what you build.</li></ul>
+<h3>You may not</h3>
+<ul><li>Redistribute, resell or share the files, edited or not, alone or inside another pack or kit.</li><li>Sell them as templates, overlay packs, stock footage or wallpapers.</li><li>Ship raw, extractable files in a game or app.</li><li>Use them to train AI models, or mint them as NFTs.</li></ul>
+<p class="sub">One license covers one person, or one company and its employees. The full text is on each product page.</p>
+<details><summary>Do I need a plugin?</summary><p>No. Drag a PNG or a clip onto a track above your footage. The FUI Pack is not an After Effects template.</p></details>
+<details><summary>GLOW or ADD?</summary><p>Use GLOW with the normal blend mode. Use ADD with Add or Screen. For an intro, put boot first and loop right after it.</p></details>
+<details><summary>Does the UI Kit need a framework?</summary><p>No. It is plain HTML, CSS and a small dependency-free script. No fonts are bundled. It uses Bahnschrift or DIN where available and falls back to system-ui.</p></details>
+<details><summary>Do I need Claude Code for VECTOR DECK?</summary><p>Yes. You install Claude Code yourself, from Anthropic. VECTOR DECK does not sell or bundle it.</p></details>
+</div></section>
+</main>
+<footer class="foot"><nav><a class="lk" href="https://vectormods.booth.pm/" rel="noopener">BOOTH</a><a class="lk" href="https://tomnexttech.gumroad.com/" rel="noopener">Gumroad</a><a class="lk" href="https://www.curseforge.com/minecraft/mc-mods/vector-hud" rel="noopener">CurseForge</a><a class="lk" href="https://github.com/tomnexttech" rel="noopener">GitHub</a><a class="lk" href="https://youtu.be/TIPVX3ZOXBI" rel="noopener">YouTube</a><a class="lk" href="https://www.patreon.com/VECTORMODS" rel="noopener">Patreon</a></nav><p>VECTOR MODS is an anonymous studio that makes hologram and HUD art and tools. The Claude Code tools are independent and not affiliated with Anthropic.</p><p lang="en">Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</p><p>© 2026 VECTOR MODS</p></footer>
+</body>
+</html>
